@@ -1,0 +1,202 @@
+{
+	"RELIANCE.NS": [
+		"Reliance Industries stock",
+		"RIL share price"
+	],
+	"TCS.NS": [
+		"TCS share price",
+		"Tata Consultancy Services stock"
+	],
+	"HDFCBANK.NS": [
+		"HDFC Bank share price",
+		"HDFCBANK stock"
+	],
+	"ICICIBANK.NS": [
+		"ICICI Bank share price",
+		"ICICI stock price"
+	],
+	"INFY.NS": [
+		"Infosys share price",
+		"INFY stock"
+	],
+	"HINDUNILVR.NS": [
+		"Hindustan Unilever stock",
+		"HUL share price"
+	],
+	"SBIN.NS": [
+		"SBI share price",
+		"State Bank of India stock"
+	],
+	"BAJFINANCE.NS": [
+		"Bajaj Finance share price",
+		"BAJFINANCE stock"
+	],
+	"BHARTIARTL.NS": [
+		"Bharti Airtel share price",
+		"Airtel stock"
+	],
+	"ITC.NS": [
+		"ITC share price",
+		"ITC stock"
+	],
+	"KOTAKBANK.NS": [
+		"Kotak Mahindra Bank share price",
+		"KOTAKBANK stock"
+	],
+	"AXISBANK.NS": [
+		"Axis Bank share price",
+		"AXISBANK stock"
+	],
+	"LT.NS": [
+		"Larsen & Toubro share price",
+		"L&T stock"
+	],
+	"HCLTECH.NS": [
+		"HCL Tech share price",
+		"HCLTECH stock"
+	],
+	"MARUTI.NS": [
+		"Maruti Suzuki share price",
+		"MARUTI stock"
+	],
+	"TATAMOTORS.NS": [
+		"Tata Motors share price",
+		"TATAMOTORS stock"
+	],
+	"TATASTEEL.NS": [
+		"Tata Steel share price",
+		"TATASTEEL stock"
+	],
+	"ASIANPAINT.NS": [
+		"Asian Paints share price",
+		"ASIANPAINT stock"
+	],
+	"WIPRO.NS": [
+		"Wipro share price",
+		"WIPRO stock"
+	],
+	"SUNPHARMA.NS": [
+		"Sun Pharma share price",
+		"SUNPHARMA stock"
+	],
+	"M&M.NS": [
+		"Mahindra and Mahindra share price",
+		"M&M stock"
+	],
+	"TITAN.NS": [
+		"Titan Company share price",
+		"TITAN stock"
+	],
+	"ULTRACEMCO.NS": [
+		"UltraTech Cement share price",
+		"ULTRACEMCO stock"
+	],
+	"ADANIENT.NS": [
+		"Adani Enterprises share price",
+		"ADANIENT stock"
+	],
+	"ADANIPORTS.NS": [
+		"Adani Ports share price",
+		"ADANIPORTS stock"
+	],
+	"POWERGRID.NS": [
+		"Power Grid Corp share price",
+		"POWERGRID stock"
+	],
+	"NTPC.NS": [
+		"NTPC share price",
+		"NTPC stock"
+	],
+	"JSWSTEEL.NS": [
+		"JSW Steel share price",
+		"JSWSTEEL stock"
+	],
+	"ETERNAL.NS": [
+		"Zomato share price",
+		"Zomato stock"
+	],
+	"PAYTM.NS": [
+		"Paytm share price",
+		"One97 Communications stock"
+	],
+	"IRCTC.NS": [
+		"IRCTC share price",
+		"IRCTC stock"
+	],
+	"DMART.NS": [
+		"DMart share price",
+		"Avenue Supermarts stock"
+	],
+	"NYKAA.NS": [
+		"Nykaa share price",
+		"FSN E-Commerce stock"
+	],
+	"TATAPOWER.NS": [
+		"Tata Power share price",
+		"TATAPOWER stock"
+	],
+	"ONGC.NS": [
+		"ONGC share price",
+		"Oil and Natural Gas Corporation stock"
+	],
+	"COALINDIA.NS": [
+		"Coal India share price",
+		"COALINDIA stock"
+	],
+	"HDFCLIFE.NS": [
+		"HDFC Life share price",
+		"HDFCLIFE stock"
+	],
+	"BAJAJFINSV.NS": [
+		"Bajaj Finserv share price",
+		"BAJAJFINSV stock"
+	],
+	"TECHM.NS": [
+		"Tech Mahindra share price",
+		"TECHM stock"
+	],
+	"DRREDDY.NS": [
+		"Dr Reddy's Laboratories share price",
+		"DRREDDY stock"
+	],
+	"BPCL.NS": [
+		"BPCL share price",
+		"Bharat Petroleum stock"
+	],
+	"HINDALCO.NS": [
+		"Hindalco Industries share price",
+		"HINDALCO stock"
+	],
+	"CIPLA.NS": [
+		"Cipla share price",
+		"CIPLA stock"
+	],
+	"GRASIM.NS": [
+		"Grasim Industries share price",
+		"GRASIM stock"
+	],
+	"BAJAJ-AUTO.NS": [
+		"Bajaj Auto share price",
+		"BAJAJ-AUTO stock"
+	],
+	"YESBANK.NS": [
+		"Yes Bank share price",
+		"YESBANK stock"
+	],
+	"IDEA.NS": [
+		"Vodafone Idea share price",
+		"IDEA stock"
+	],
+	"SAIL.NS": [
+		"SAIL share price",
+		"Steel Authority of India stock"
+	],
+	"PNB.NS": [
+		"PNB share price",
+		"Punjab National Bank stock"
+	],
+	"BANKBARODA.NS": [
+		"Bank of Baroda share price",
+		"BANKBARODA stock"
+	]
+}

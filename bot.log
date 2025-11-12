@@ -1,0 +1,1302 @@
+2025-07-29 13:19:47,350 - INFO - Starting stock trend analysis bot...
+2025-07-29 13:19:47,362 - WARNING - WARNING: PERPLEXITY_API_KEY not found. AI summary will be disabled.
+2025-07-29 13:19:47,377 - INFO - --- Starting processing for: ADANIPORTS.NS ---
+2025-07-29 13:19:47,393 - INFO - --- Starting processing for: SAIL.NS ---
+2025-07-29 13:19:49,329 - INFO - Successfully fetched Google Trends for keyword: 'Adani Ports share price'
+2025-07-29 13:19:49,343 - INFO - Successfully fetched Google Trends for keyword: 'SAIL share price'
+2025-07-29 13:20:00,360 - INFO - Successfully fetched Google Trends for keyword: 'ADANIPORTS stock'
+2025-07-29 13:20:00,769 - INFO - Successfully fetched Google Trends for keyword: 'Steel Authority of India stock'
+2025-07-29 13:20:15,484 - INFO - Successfully fetched yfinance data for ticker: ADANIPORTS.NS
+2025-07-29 13:20:15,491 - INFO - [ADANIPORTS.NS] Latest interest: 20.00, Baseline (7-day): 12.86, Change: 55.56%
+2025-07-29 13:20:15,491 - INFO - Spike detected for ADANIPORTS.NS on 7-day baseline! Increase: 55.56%
+2025-07-29 13:20:15,491 - INFO - Searching for news with term: 'Adani Ports share price India'
+2025-07-29 13:20:15,500 - INFO - Successfully fetched yfinance data for ticker: SAIL.NS
+2025-07-29 13:20:15,505 - INFO - [SAIL.NS] Latest interest: 70.00, Baseline (7-day): 39.57, Change: 76.90%
+2025-07-29 13:20:15,506 - INFO - Spike detected for SAIL.NS on 7-day baseline! Increase: 76.90%
+2025-07-29 13:20:15,506 - INFO - Searching for news with term: 'SAIL share price India'
+2025-07-29 13:20:16,026 - INFO - No news articles found for 'SAIL share price India' in the last 24 hours.
+2025-07-29 13:20:16,026 - INFO - No news articles found for 'Adani Ports share price India' in the last 24 hours.
+2025-07-29 13:20:16,028 - INFO - --- Starting processing for: WIPRO.NS ---
+2025-07-29 13:20:16,570 - INFO - Plot saved to plots\SAIL.NS_trend.png
+2025-07-29 13:26:36,714 - INFO - Starting stock trend analysis bot...
+2025-07-29 13:29:54,972 - INFO - Starting stock trend analysis bot...
+2025-07-29 13:29:54,972 - INFO - Downloading NLTK 'vader_lexicon' for sentiment analysis...
+2025-07-29 13:29:55,470 - INFO - Download complete.
+2025-07-29 13:29:55,483 - ERROR - FATAL: Could not decode JSON from 'config.json'. Check for syntax errors.
+2025-07-29 13:30:32,477 - INFO - Starting stock trend analysis bot...
+2025-07-29 13:30:32,512 - WARNING - WARNING: PERPLEXITY_API_KEY not found. AI summary will be disabled.
+2025-07-29 13:30:32,606 - INFO - --- Starting processing for: ADANIPORTS.NS ---
+2025-07-29 13:30:32,622 - INFO - --- Starting processing for: ICICIBANK.NS ---
+2025-07-29 13:30:33,653 - INFO - Successfully fetched yfinance data for ticker: ADANIPORTS.NS
+2025-07-29 13:30:34,500 - INFO - Successfully fetched yfinance data for ticker: ICICIBANK.NS
+2025-07-29 13:30:34,523 - INFO - Successfully fetched Google Trends for keyword: 'Adani Ports share price'
+2025-07-29 13:30:35,874 - INFO - Successfully fetched Google Trends for keyword: 'ICICI Bank share price'
+2025-07-29 13:30:46,582 - INFO - Successfully fetched Google Trends for keyword: 'ADANIPORTS stock'
+2025-07-29 13:30:50,215 - INFO - Successfully fetched Google Trends for keyword: 'ICICI stock price'
+2025-07-29 13:30:56,592 - INFO - [ADANIPORTS.NS] Latest interest: 20.00, Baseline (7-day): 12.86, Change: 55.56%
+2025-07-29 13:30:56,592 - INFO - Spike detected for ADANIPORTS.NS on 7-day baseline! Increase: 55.56%
+2025-07-29 13:30:57,984 - INFO - No news articles found for '"Adani Ports share price" India' in the last 24 hours.
+2025-07-29 13:30:58,435 - INFO - Plot saved to plots\ADANIPORTS.NS_trend.png
+2025-07-29 13:31:00,224 - INFO - [ICICIBANK.NS] Latest interest: 49.50, Baseline (7-day): 41.86, Change: 18.26%
+2025-07-29 13:31:00,226 - INFO - [ICICIBANK.NS] Latest interest: 49.50, Baseline (30-day): 28.30, Change: 74.91%
+2025-07-29 13:31:00,226 - INFO - Spike detected for ICICIBANK.NS on 30-day baseline! Increase: 74.91%
+2025-07-29 13:31:00,946 - INFO - No news articles found for '"ICICI Bank share price" India' in the last 24 hours.
+2025-07-29 13:31:01,352 - INFO - Plot saved to plots\ICICIBANK.NS_trend.png
+2025-07-29 13:31:05,363 - ERROR - Failed to send Telegram alert: Timed out
+2025-07-29 13:31:05,365 - INFO - --- Finished processing ADANIPORTS.NS ---
+
+2025-07-29 13:31:05,365 - INFO - --- Starting processing for: GRASIM.NS ---
+2025-07-29 13:31:05,799 - INFO - Successfully fetched yfinance data for ticker: GRASIM.NS
+2025-07-29 13:31:06,562 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 13:31:06,566 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 13:31:06,569 - INFO - --- Finished processing ICICIBANK.NS ---
+
+2025-07-29 13:31:06,570 - INFO - --- Starting processing for: CIPLA.NS ---
+2025-07-29 13:31:07,038 - INFO - Successfully fetched yfinance data for ticker: CIPLA.NS
+2025-07-29 13:31:07,103 - WARNING - Rate limit hit for 'Grasim Industries share price'. Waiting for 60 seconds.
+2025-07-29 13:31:09,333 - INFO - Successfully fetched Google Trends for keyword: 'Cipla share price'
+2025-07-29 13:31:21,080 - INFO - Successfully fetched Google Trends for keyword: 'CIPLA stock'
+2025-07-29 13:31:31,090 - INFO - [CIPLA.NS] Latest interest: 82.00, Baseline (7-day): 42.93, Change: 91.01%
+2025-07-29 13:31:31,091 - INFO - Spike detected for CIPLA.NS on 7-day baseline! Increase: 91.01%
+2025-07-29 13:31:31,805 - INFO - No news articles found for '"Cipla share price" India' in the last 24 hours.
+2025-07-29 13:31:32,210 - INFO - Plot saved to plots\CIPLA.NS_trend.png
+2025-07-29 13:31:36,229 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 13:31:36,231 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 13:31:36,234 - INFO - --- Finished processing CIPLA.NS ---
+
+2025-07-29 13:31:36,234 - INFO - --- Starting processing for: PNB.NS ---
+2025-07-29 13:31:37,759 - INFO - Successfully fetched yfinance data for ticker: PNB.NS
+2025-07-29 13:31:40,779 - INFO - Successfully fetched Google Trends for keyword: 'PNB share price'
+2025-07-29 13:31:52,098 - INFO - Successfully fetched Google Trends for keyword: 'Punjab National Bank stock'
+2025-07-29 13:32:02,107 - INFO - [PNB.NS] Latest interest: 30.00, Baseline (7-day): 23.36, Change: 28.44%
+2025-07-29 13:32:02,108 - INFO - [PNB.NS] Latest interest: 30.00, Baseline (30-day): 25.43, Change: 17.96%
+2025-07-29 13:32:02,108 - INFO - No significant spike for PNB.NS.
+2025-07-29 13:32:02,108 - INFO - --- Finished processing PNB.NS ---
+
+2025-07-29 13:32:02,108 - INFO - --- Starting processing for: IDEA.NS ---
+2025-07-29 13:32:03,252 - INFO - Successfully fetched yfinance data for ticker: IDEA.NS
+2025-07-29 13:32:04,833 - INFO - Successfully fetched Google Trends for keyword: 'Vodafone Idea share price'
+2025-07-29 13:32:17,138 - WARNING - Rate limit hit for 'IDEA stock'. Waiting for 60 seconds.
+2025-07-29 13:32:20,602 - INFO - Successfully fetched Google Trends for keyword: 'GRASIM stock'
+2025-07-29 13:32:30,609 - INFO - [GRASIM.NS] Latest interest: 0.00, Baseline (7-day): 1.43, Change: -100.00%
+2025-07-29 13:32:30,610 - INFO - [GRASIM.NS] Latest interest: 0.00, Baseline (30-day): 0.77, Change: -100.00%
+2025-07-29 13:32:30,610 - INFO - No significant spike for GRASIM.NS.
+2025-07-29 13:32:30,610 - INFO - --- Finished processing GRASIM.NS ---
+
+2025-07-29 13:32:30,610 - INFO - --- Starting processing for: ADANIENT.NS ---
+2025-07-29 13:32:30,974 - INFO - Successfully fetched yfinance data for ticker: ADANIENT.NS
+2025-07-29 13:32:32,083 - INFO - Successfully fetched Google Trends for keyword: 'Adani Enterprises share price'
+2025-07-29 13:32:44,994 - INFO - Successfully fetched Google Trends for keyword: 'ADANIENT stock'
+2025-07-29 13:32:55,003 - INFO - [ADANIENT.NS] Latest interest: 45.00, Baseline (7-day): 29.14, Change: 54.41%
+2025-07-29 13:32:55,003 - INFO - Spike detected for ADANIENT.NS on 7-day baseline! Increase: 54.41%
+2025-07-29 13:32:55,880 - INFO - No news articles found for '"Adani Enterprises share price" India' in the last 24 hours.
+2025-07-29 13:32:56,306 - INFO - Plot saved to plots\ADANIENT.NS_trend.png
+2025-07-29 13:33:00,636 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 13:33:00,639 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 13:33:00,642 - INFO - --- Finished processing ADANIENT.NS ---
+
+2025-07-29 13:33:00,643 - INFO - --- Starting processing for: COALINDIA.NS ---
+2025-07-29 13:33:04,500 - INFO - Successfully fetched yfinance data for ticker: COALINDIA.NS
+2025-07-29 13:33:06,342 - INFO - Successfully fetched Google Trends for keyword: 'Coal India share price'
+2025-07-29 13:33:17,777 - INFO - Successfully fetched Google Trends for keyword: 'COALINDIA stock'
+2025-07-29 13:33:27,149 - INFO - [IDEA.NS] Latest interest: 48.00, Baseline (7-day): 32.29, Change: 48.67%
+2025-07-29 13:33:27,150 - INFO - Spike detected for IDEA.NS on 7-day baseline! Increase: 48.67%
+2025-07-29 13:33:27,787 - INFO - [COALINDIA.NS] Latest interest: 27.50, Baseline (7-day): 20.86, Change: 31.85%
+2025-07-29 13:33:27,787 - INFO - Spike detected for COALINDIA.NS on 7-day baseline! Increase: 31.85%
+2025-07-29 13:33:27,795 - INFO - No news articles found for '"Vodafone Idea share price" India' in the last 24 hours.
+2025-07-29 13:33:28,223 - INFO - Plot saved to plots\IDEA.NS_trend.png
+2025-07-29 13:33:28,677 - INFO - No news articles found for '"Coal India share price" India' in the last 24 hours.
+2025-07-29 13:33:29,607 - INFO - Plot saved to plots\COALINDIA.NS_trend.png
+2025-07-29 13:33:32,417 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 13:33:32,421 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 13:33:32,423 - INFO - --- Finished processing IDEA.NS ---
+
+2025-07-29 13:33:32,424 - INFO - --- Starting processing for: HINDALCO.NS ---
+2025-07-29 13:33:33,221 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 13:33:33,223 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 13:33:33,226 - INFO - --- Finished processing COALINDIA.NS ---
+
+2025-07-29 13:33:33,227 - INFO - --- Starting processing for: BANKBARODA.NS ---
+2025-07-29 13:33:33,470 - INFO - Successfully fetched yfinance data for ticker: HINDALCO.NS
+2025-07-29 13:33:33,959 - INFO - Successfully fetched yfinance data for ticker: BANKBARODA.NS
+2025-07-29 13:33:34,506 - INFO - Successfully fetched Google Trends for keyword: 'Hindalco Industries share price'
+2025-07-29 13:33:36,265 - INFO - Successfully fetched Google Trends for keyword: 'Bank of Baroda share price'
+2025-07-29 13:33:45,064 - INFO - Successfully fetched Google Trends for keyword: 'HINDALCO stock'
+2025-07-29 13:33:50,676 - INFO - Successfully fetched Google Trends for keyword: 'BANKBARODA stock'
+2025-07-29 13:33:55,075 - INFO - [HINDALCO.NS] Latest interest: 35.50, Baseline (7-day): 43.36, Change: -18.12%
+2025-07-29 13:33:55,076 - INFO - [HINDALCO.NS] Latest interest: 35.50, Baseline (30-day): 17.20, Change: 106.40%
+2025-07-29 13:33:55,076 - INFO - Spike detected for HINDALCO.NS on 30-day baseline! Increase: 106.40%
+2025-07-29 13:33:55,430 - INFO - No news articles found for '"Hindalco Industries share price" India' in the last 24 hours.
+2025-07-29 13:33:55,877 - INFO - Plot saved to plots\HINDALCO.NS_trend.png
+2025-07-29 13:33:59,927 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 13:33:59,929 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 13:33:59,932 - INFO - --- Finished processing HINDALCO.NS ---
+
+2025-07-29 13:33:59,932 - INFO - --- Starting processing for: POWERGRID.NS ---
+2025-07-29 13:34:00,247 - INFO - Successfully fetched yfinance data for ticker: POWERGRID.NS
+2025-07-29 13:34:00,686 - INFO - [BANKBARODA.NS] Latest interest: 63.00, Baseline (7-day): 39.57, Change: 59.21%
+2025-07-29 13:34:00,686 - INFO - Spike detected for BANKBARODA.NS on 7-day baseline! Increase: 59.21%
+2025-07-29 13:34:01,036 - INFO - No news articles found for '"Bank of Baroda share price" India' in the last 24 hours.
+2025-07-29 13:34:01,510 - INFO - Plot saved to plots\BANKBARODA.NS_trend.png
+2025-07-29 13:34:01,570 - INFO - Successfully fetched Google Trends for keyword: 'Power Grid Corp share price'
+2025-07-29 13:34:04,948 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 13:34:04,951 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 13:34:04,954 - INFO - --- Finished processing BANKBARODA.NS ---
+
+2025-07-29 13:34:04,954 - INFO - --- Starting processing for: ONGC.NS ---
+2025-07-29 13:34:06,827 - INFO - Successfully fetched yfinance data for ticker: ONGC.NS
+2025-07-29 13:34:07,959 - INFO - Successfully fetched Google Trends for keyword: 'ONGC share price'
+2025-07-29 13:34:12,413 - INFO - Successfully fetched Google Trends for keyword: 'POWERGRID stock'
+2025-07-29 13:34:20,810 - INFO - Successfully fetched Google Trends for keyword: 'Oil and Natural Gas Corporation stock'
+2025-07-29 13:34:22,424 - INFO - [POWERGRID.NS] Latest interest: 39.00, Baseline (7-day): 39.07, Change: -0.18%
+2025-07-29 13:34:22,425 - INFO - [POWERGRID.NS] Latest interest: 39.00, Baseline (30-day): 14.52, Change: 168.66%
+2025-07-29 13:34:22,425 - INFO - Spike detected for POWERGRID.NS on 30-day baseline! Increase: 168.66%
+2025-07-29 13:34:24,126 - INFO - No news articles found for '"Power Grid Corp share price" India' in the last 24 hours.
+2025-07-29 13:34:24,545 - INFO - Plot saved to plots\POWERGRID.NS_trend.png
+2025-07-29 13:34:30,821 - INFO - [ONGC.NS] Latest interest: 41.00, Baseline (7-day): 29.14, Change: 40.69%
+2025-07-29 13:34:30,822 - INFO - Spike detected for ONGC.NS on 7-day baseline! Increase: 40.69%
+2025-07-29 13:34:30,832 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 13:34:30,834 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 13:34:30,837 - INFO - --- Finished processing POWERGRID.NS ---
+
+2025-07-29 13:34:30,838 - INFO - --- Starting processing for: TATAMOTORS.NS ---
+2025-07-29 13:34:31,155 - INFO - Successfully fetched yfinance data for ticker: TATAMOTORS.NS
+2025-07-29 13:34:31,169 - INFO - No news articles found for '"ONGC share price" India' in the last 24 hours.
+2025-07-29 13:34:31,576 - INFO - Plot saved to plots\ONGC.NS_trend.png
+2025-07-29 13:34:32,590 - INFO - Successfully fetched Google Trends for keyword: 'Tata Motors share price'
+2025-07-29 13:34:37,111 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 13:34:37,112 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 13:34:37,115 - INFO - --- Finished processing ONGC.NS ---
+
+2025-07-29 13:34:37,116 - INFO - --- Starting processing for: YESBANK.NS ---
+2025-07-29 13:34:37,403 - INFO - Successfully fetched yfinance data for ticker: YESBANK.NS
+2025-07-29 13:34:38,750 - WARNING - Rate limit hit for 'Yes Bank share price'. Waiting for 60 seconds.
+2025-07-29 13:34:47,264 - INFO - Successfully fetched Google Trends for keyword: 'TATAMOTORS stock'
+2025-07-29 13:34:57,274 - INFO - [TATAMOTORS.NS] Latest interest: 25.00, Baseline (7-day): 36.93, Change: -32.30%
+2025-07-29 13:34:57,275 - INFO - [TATAMOTORS.NS] Latest interest: 25.00, Baseline (30-day): 23.32, Change: 7.22%
+2025-07-29 13:34:57,275 - INFO - No significant spike for TATAMOTORS.NS.
+2025-07-29 13:34:57,275 - INFO - --- Finished processing TATAMOTORS.NS ---
+
+2025-07-29 13:34:57,276 - INFO - --- Starting processing for: BAJAJFINSV.NS ---
+2025-07-29 13:34:58,195 - WARNING - Rate limit hit for 'Bajaj Finserv share price'. Waiting for 60 seconds.
+2025-07-29 13:35:00,076 - INFO - Successfully fetched yfinance data for ticker: BAJAJFINSV.NS
+2025-07-29 13:35:50,008 - INFO - Successfully fetched Google Trends for keyword: 'YESBANK stock'
+2025-07-29 13:36:00,019 - INFO - [YESBANK.NS] Latest interest: 0.00, Baseline (7-day): 0.71, Change: -100.00%
+2025-07-29 13:36:00,019 - INFO - [YESBANK.NS] Latest interest: 0.00, Baseline (30-day): 0.17, Change: -100.00%
+2025-07-29 13:36:00,020 - INFO - No significant spike for YESBANK.NS.
+2025-07-29 13:36:00,020 - INFO - --- Finished processing YESBANK.NS ---
+
+2025-07-29 13:36:00,020 - INFO - --- Starting processing for: SBIN.NS ---
+2025-07-29 13:36:03,670 - INFO - Successfully fetched yfinance data for ticker: SBIN.NS
+2025-07-29 13:36:04,639 - WARNING - Rate limit hit for 'SBI share price'. Waiting for 60 seconds.
+2025-07-29 13:36:12,575 - INFO - Successfully fetched Google Trends for keyword: 'BAJAJFINSV stock'
+2025-07-29 13:36:22,578 - WARNING - No Google Trends data for BAJAJFINSV.NS. Aborting.
+2025-07-29 13:36:22,578 - INFO - --- Starting processing for: RELIANCE.NS ---
+2025-07-29 13:36:24,048 - INFO - Successfully fetched yfinance data for ticker: RELIANCE.NS
+2025-07-29 13:36:25,216 - WARNING - Rate limit hit for 'Reliance Industries stock'. Waiting for 60 seconds.
+2025-07-29 13:37:16,010 - INFO - Successfully fetched Google Trends for keyword: 'State Bank of India stock'
+2025-07-29 13:37:26,021 - INFO - [SBIN.NS] Latest interest: 13.00, Baseline (7-day): 7.86, Change: 65.45%
+2025-07-29 13:37:26,021 - INFO - Spike detected for SBIN.NS on 7-day baseline! Increase: 65.45%
+2025-07-29 13:37:26,786 - INFO - No news articles found for '"SBI share price" India' in the last 24 hours.
+2025-07-29 13:37:27,198 - INFO - Plot saved to plots\SBIN.NS_trend.png
+2025-07-29 13:37:31,550 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 13:37:31,552 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 13:37:31,554 - INFO - --- Finished processing SBIN.NS ---
+
+2025-07-29 13:37:31,555 - INFO - --- Starting processing for: WIPRO.NS ---
+2025-07-29 13:37:32,341 - INFO - Successfully fetched yfinance data for ticker: WIPRO.NS
+2025-07-29 13:37:33,792 - WARNING - Rate limit hit for 'Wipro share price'. Waiting for 60 seconds.
+2025-07-29 13:37:36,793 - INFO - Successfully fetched Google Trends for keyword: 'RIL share price'
+2025-07-29 13:37:46,803 - INFO - [RELIANCE.NS] Latest interest: 59.00, Baseline (7-day): 48.29, Change: 22.19%
+2025-07-29 13:37:46,803 - INFO - [RELIANCE.NS] Latest interest: 59.00, Baseline (30-day): 44.53, Change: 32.49%
+2025-07-29 13:37:46,804 - INFO - No significant spike for RELIANCE.NS.
+2025-07-29 13:37:46,804 - INFO - --- Finished processing RELIANCE.NS ---
+
+2025-07-29 13:37:46,804 - INFO - --- Starting processing for: HDFCBANK.NS ---
+2025-07-29 13:37:47,396 - INFO - Successfully fetched yfinance data for ticker: HDFCBANK.NS
+2025-07-29 13:37:48,114 - WARNING - Rate limit hit for 'HDFC Bank share price'. Waiting for 60 seconds.
+2025-07-29 13:38:45,557 - INFO - Successfully fetched Google Trends for keyword: 'WIPRO stock'
+2025-07-29 13:38:55,567 - INFO - [WIPRO.NS] Latest interest: 42.00, Baseline (7-day): 25.29, Change: 66.10%
+2025-07-29 13:38:55,567 - INFO - Spike detected for WIPRO.NS on 7-day baseline! Increase: 66.10%
+2025-07-29 13:38:56,391 - INFO - No news articles found for '"Wipro share price" India' in the last 24 hours.
+2025-07-29 13:38:56,801 - INFO - Plot saved to plots\WIPRO.NS_trend.png
+2025-07-29 13:38:59,558 - WARNING - Rate limit hit for 'HDFCBANK stock'. Waiting for 60 seconds.
+2025-07-29 13:39:02,572 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 13:39:02,574 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 13:39:02,577 - INFO - --- Finished processing WIPRO.NS ---
+
+2025-07-29 13:39:02,577 - INFO - --- Starting processing for: PAYTM.NS ---
+2025-07-29 13:39:04,850 - INFO - Successfully fetched yfinance data for ticker: PAYTM.NS
+2025-07-29 13:39:09,773 - WARNING - Rate limit hit for 'Paytm share price'. Waiting for 60 seconds.
+2025-07-29 13:40:09,562 - WARNING - No Google Trends data for HDFCBANK.NS. Aborting.
+2025-07-29 13:40:09,563 - INFO - --- Starting processing for: TITAN.NS ---
+2025-07-29 13:40:09,891 - INFO - Successfully fetched yfinance data for ticker: TITAN.NS
+2025-07-29 13:40:11,316 - WARNING - Rate limit hit for 'Titan Company share price'. Waiting for 60 seconds.
+2025-07-29 13:40:21,817 - INFO - Successfully fetched Google Trends for keyword: 'One97 Communications stock'
+2025-07-29 13:40:31,819 - WARNING - No Google Trends data for PAYTM.NS. Aborting.
+2025-07-29 13:40:31,820 - INFO - --- Starting processing for: ITC.NS ---
+2025-07-29 13:40:32,714 - INFO - Successfully fetched yfinance data for ticker: ITC.NS
+2025-07-29 13:40:33,590 - WARNING - Rate limit hit for 'ITC share price'. Waiting for 60 seconds.
+2025-07-29 13:41:22,376 - INFO - Successfully fetched Google Trends for keyword: 'TITAN stock'
+2025-07-29 13:41:32,385 - INFO - [TITAN.NS] Latest interest: 20.00, Baseline (7-day): 20.00, Change: 0.00%
+2025-07-29 13:41:32,386 - INFO - [TITAN.NS] Latest interest: 20.00, Baseline (30-day): 15.73, Change: 27.12%
+2025-07-29 13:41:32,386 - INFO - No significant spike for TITAN.NS.
+2025-07-29 13:41:32,387 - INFO - --- Finished processing TITAN.NS ---
+
+2025-07-29 13:41:32,387 - INFO - --- Starting processing for: M&M.NS ---
+2025-07-29 13:41:32,884 - INFO - Successfully fetched yfinance data for ticker: M&M.NS
+2025-07-29 13:41:33,630 - WARNING - Rate limit hit for 'Mahindra and Mahindra share price'. Waiting for 60 seconds.
+2025-07-29 13:41:44,974 - INFO - Successfully fetched Google Trends for keyword: 'ITC stock'
+2025-07-29 13:41:54,983 - INFO - [ITC.NS] Latest interest: 32.00, Baseline (7-day): 28.14, Change: 13.71%
+2025-07-29 13:41:54,984 - INFO - [ITC.NS] Latest interest: 32.00, Baseline (30-day): 26.37, Change: 21.37%
+2025-07-29 13:41:54,984 - INFO - No significant spike for ITC.NS.
+2025-07-29 13:41:54,984 - INFO - --- Finished processing ITC.NS ---
+
+2025-07-29 13:41:54,985 - INFO - --- Starting processing for: HINDUNILVR.NS ---
+2025-07-29 13:41:55,413 - INFO - Successfully fetched yfinance data for ticker: HINDUNILVR.NS
+2025-07-29 13:41:56,631 - WARNING - Rate limit hit for 'Hindustan Unilever stock'. Waiting for 60 seconds.
+2025-07-29 13:42:44,171 - INFO - Successfully fetched Google Trends for keyword: 'M&M stock'
+2025-07-29 13:42:54,181 - INFO - [M&M.NS] Latest interest: 6.00, Baseline (7-day): 9.29, Change: -35.38%
+2025-07-29 13:42:54,182 - INFO - [M&M.NS] Latest interest: 6.00, Baseline (30-day): 4.13, Change: 45.16%
+2025-07-29 13:42:54,182 - INFO - No significant spike for M&M.NS.
+2025-07-29 13:42:54,182 - INFO - --- Finished processing M&M.NS ---
+
+2025-07-29 13:42:54,183 - INFO - --- Starting processing for: ETERNAL.NS ---
+2025-07-29 13:42:54,445 - INFO - Successfully fetched yfinance data for ticker: ETERNAL.NS
+2025-07-29 13:42:55,050 - WARNING - Rate limit hit for 'Zomato share price'. Waiting for 60 seconds.
+2025-07-29 13:43:08,124 - INFO - Successfully fetched Google Trends for keyword: 'HUL share price'
+2025-07-29 13:43:18,136 - INFO - [HINDUNILVR.NS] Latest interest: 32.00, Baseline (7-day): 23.43, Change: 36.59%
+2025-07-29 13:43:18,137 - INFO - Spike detected for HINDUNILVR.NS on 7-day baseline! Increase: 36.59%
+2025-07-29 13:43:18,654 - INFO - No news articles found for '"Hindustan Unilever stock" India' in the last 24 hours.
+2025-07-29 13:43:19,063 - INFO - Plot saved to plots\HINDUNILVR.NS_trend.png
+2025-07-29 13:43:22,386 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 13:43:22,388 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 13:43:22,390 - INFO - --- Finished processing HINDUNILVR.NS ---
+
+2025-07-29 13:43:22,391 - INFO - --- Starting processing for: NTPC.NS ---
+2025-07-29 13:43:22,697 - INFO - Successfully fetched yfinance data for ticker: NTPC.NS
+2025-07-29 13:43:24,428 - WARNING - Rate limit hit for 'NTPC share price'. Waiting for 60 seconds.
+2025-07-29 13:44:06,505 - INFO - Successfully fetched Google Trends for keyword: 'Zomato stock'
+2025-07-29 13:44:16,514 - INFO - [ETERNAL.NS] Latest interest: 28.00, Baseline (7-day): 44.29, Change: -36.77%
+2025-07-29 13:44:16,515 - INFO - [ETERNAL.NS] Latest interest: 28.00, Baseline (30-day): 16.20, Change: 72.84%
+2025-07-29 13:44:16,515 - INFO - Spike detected for ETERNAL.NS on 30-day baseline! Increase: 72.84%
+2025-07-29 13:44:17,023 - INFO - No news articles found for '"Zomato share price" India' in the last 24 hours.
+2025-07-29 13:44:17,433 - INFO - Plot saved to plots\ETERNAL.NS_trend.png
+2025-07-29 13:44:20,858 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 13:44:20,860 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 13:44:20,863 - INFO - --- Finished processing ETERNAL.NS ---
+
+2025-07-29 13:44:20,863 - INFO - --- Starting processing for: ULTRACEMCO.NS ---
+2025-07-29 13:44:21,181 - INFO - Successfully fetched yfinance data for ticker: ULTRACEMCO.NS
+2025-07-29 13:44:22,193 - WARNING - Rate limit hit for 'UltraTech Cement share price'. Waiting for 60 seconds.
+2025-07-29 13:44:35,558 - WARNING - Rate limit hit for 'NTPC stock'. Waiting for 60 seconds.
+2025-07-29 19:49:48,838 - INFO - Starting stock trend analysis bot...
+2025-07-29 19:49:48,893 - WARNING - WARNING: PERPLEXITY_API_KEY not found. AI summary will be disabled.
+2025-07-29 19:49:48,934 - INFO - --- Starting processing for: BPCL.NS ---
+2025-07-29 19:49:48,934 - INFO - --- Starting processing for: TCS.NS ---
+2025-07-29 19:49:50,875 - WARNING - Rate limit hit for 'BPCL share price'. Waiting for 60 seconds.
+2025-07-29 19:49:50,876 - WARNING - Rate limit hit for 'TCS share price'. Waiting for 60 seconds.
+2025-07-29 19:49:54,307 - INFO - Successfully fetched yfinance data for ticker: TCS.NS
+2025-07-29 19:49:54,677 - INFO - Successfully fetched yfinance data for ticker: BPCL.NS
+2025-07-29 19:51:02,609 - INFO - Successfully fetched Google Trends for keyword: 'Tata Consultancy Services stock'
+2025-07-29 19:51:02,614 - INFO - Successfully fetched Google Trends for keyword: 'Bharat Petroleum stock'
+2025-07-29 19:51:12,640 - INFO - [BPCL.NS] Latest interest: 0.00, Baseline (7-day): 23.43, Change: -100.00%
+2025-07-29 19:51:12,643 - INFO - [BPCL.NS] Latest interest: 0.00, Baseline (30-day): 8.80, Change: -100.00%
+2025-07-29 19:51:12,643 - INFO - No significant spike for BPCL.NS.
+2025-07-29 19:51:12,644 - INFO - --- Finished processing BPCL.NS ---
+
+2025-07-29 19:51:12,652 - INFO - [TCS.NS] Latest interest: 86.00, Baseline (7-day): 13.14, Change: 554.35%
+2025-07-29 19:51:12,652 - INFO - Spike detected for TCS.NS on 7-day baseline! Increase: 554.35%
+2025-07-29 19:51:12,653 - INFO - --- Starting processing for: INFY.NS ---
+2025-07-29 19:51:13,223 - INFO - Successfully fetched yfinance data for ticker: INFY.NS
+2025-07-29 19:51:13,826 - INFO - No news articles found for '"TCS share price" India' in the last 24 hours.
+2025-07-29 19:51:14,361 - INFO - Plot saved to plots\TCS.NS_trend.png
+2025-07-29 19:51:14,659 - INFO - Successfully fetched Google Trends for keyword: 'Infosys share price'
+2025-07-29 19:51:17,712 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 19:51:17,714 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 19:51:17,716 - INFO - --- Finished processing TCS.NS ---
+
+2025-07-29 19:51:17,716 - INFO - --- Starting processing for: GRASIM.NS ---
+2025-07-29 19:51:18,049 - INFO - Successfully fetched yfinance data for ticker: GRASIM.NS
+2025-07-29 19:51:19,786 - INFO - Successfully fetched Google Trends for keyword: 'Grasim Industries share price'
+2025-07-29 19:51:25,818 - INFO - Successfully fetched Google Trends for keyword: 'INFY stock'
+2025-07-29 19:51:30,834 - INFO - Successfully fetched Google Trends for keyword: 'GRASIM stock'
+2025-07-29 19:53:04,063 - INFO - Starting stock trend analysis bot...
+2025-07-29 19:53:04,065 - WARNING - WARNING: PERPLEXITY_API_KEY not found. AI summary will be disabled.
+2025-07-29 19:53:04,087 - INFO - --- Starting processing for: ADANIENT.NS ---
+2025-07-29 19:53:04,102 - INFO - --- Starting processing for: IRCTC.NS ---
+2025-07-29 19:53:04,924 - INFO - Successfully fetched yfinance data for ticker: ADANIENT.NS
+2025-07-29 19:53:05,117 - INFO - Successfully fetched yfinance data for ticker: IRCTC.NS
+2025-07-29 19:53:06,084 - INFO - Successfully fetched Google Trends for keyword: 'Adani Enterprises share price'
+2025-07-29 19:53:06,088 - INFO - Successfully fetched Google Trends for keyword: 'IRCTC share price'
+2025-07-29 19:53:22,029 - WARNING - Rate limit hit for 'ADANIENT stock'. Waiting for 60 seconds.
+2025-07-29 19:53:29,832 - INFO - Successfully fetched Google Trends for keyword: 'IRCTC stock'
+2025-07-29 19:53:39,843 - INFO - [IRCTC.NS] Latest interest: 39.00, Baseline (7-day): 29.14, Change: 33.82%
+2025-07-29 19:53:39,843 - INFO - Spike detected for IRCTC.NS on 7-day baseline! Increase: 33.82%
+2025-07-29 19:53:40,871 - INFO - No news articles found for '"IRCTC share price" India' in the last 24 hours.
+2025-07-29 19:53:41,339 - INFO - Plot saved to plots\IRCTC.NS_trend.png
+2025-07-29 19:53:47,116 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 19:53:47,118 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 19:53:47,121 - INFO - --- Finished processing IRCTC.NS ---
+
+2025-07-29 19:53:47,121 - INFO - --- Starting processing for: HCLTECH.NS ---
+2025-07-29 19:53:47,479 - INFO - Successfully fetched yfinance data for ticker: HCLTECH.NS
+2025-07-29 19:53:49,289 - INFO - Successfully fetched Google Trends for keyword: 'HCL Tech share price'
+2025-07-29 19:54:04,856 - INFO - Successfully fetched Google Trends for keyword: 'HCLTECH stock'
+2025-07-29 19:54:14,866 - INFO - [HCLTECH.NS] Latest interest: 55.00, Baseline (7-day): 13.79, Change: 298.96%
+2025-07-29 19:54:14,867 - INFO - Spike detected for HCLTECH.NS on 7-day baseline! Increase: 298.96%
+2025-07-29 19:54:16,099 - INFO - No news articles found for '"HCL Tech share price" India' in the last 24 hours.
+2025-07-29 19:54:16,499 - INFO - Plot saved to plots\HCLTECH.NS_trend.png
+2025-07-29 19:54:19,784 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 19:54:19,786 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 19:54:19,788 - INFO - --- Finished processing HCLTECH.NS ---
+
+2025-07-29 19:54:19,789 - INFO - --- Starting processing for: TATASTEEL.NS ---
+2025-07-29 19:54:20,129 - INFO - Successfully fetched yfinance data for ticker: TATASTEEL.NS
+2025-07-29 19:54:22,058 - INFO - Successfully fetched Google Trends for keyword: 'Tata Steel share price'
+2025-07-29 19:54:32,040 - INFO - [ADANIENT.NS] Latest interest: 46.00, Baseline (7-day): 30.00, Change: 53.33%
+2025-07-29 19:54:32,040 - INFO - Spike detected for ADANIENT.NS on 7-day baseline! Increase: 53.33%
+2025-07-29 19:54:32,483 - INFO - No news articles found for '"Adani Enterprises share price" India' in the last 24 hours.
+2025-07-29 19:54:32,915 - INFO - Plot saved to plots\ADANIENT.NS_trend.png
+2025-07-29 19:54:33,519 - INFO - Successfully fetched Google Trends for keyword: 'TATASTEEL stock'
+2025-07-29 19:54:37,192 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 19:54:37,193 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 19:54:37,195 - INFO - --- Finished processing ADANIENT.NS ---
+
+2025-07-29 19:54:37,196 - INFO - --- Starting processing for: DMART.NS ---
+2025-07-29 19:54:39,065 - INFO - Successfully fetched Google Trends for keyword: 'DMart share price'
+2025-07-29 19:54:39,898 - INFO - Successfully fetched yfinance data for ticker: DMART.NS
+2025-07-29 19:54:43,528 - INFO - [TATASTEEL.NS] Latest interest: 27.50, Baseline (7-day): 26.36, Change: 4.34%
+2025-07-29 19:54:43,529 - INFO - [TATASTEEL.NS] Latest interest: 27.50, Baseline (30-day): 23.15, Change: 18.79%
+2025-07-29 19:54:43,529 - INFO - No significant spike for TATASTEEL.NS.
+2025-07-29 19:54:43,530 - INFO - --- Finished processing TATASTEEL.NS ---
+
+2025-07-29 19:54:43,530 - INFO - --- Starting processing for: GRASIM.NS ---
+2025-07-29 19:54:43,715 - INFO - Successfully fetched yfinance data for ticker: GRASIM.NS
+2025-07-29 19:54:45,609 - INFO - Successfully fetched Google Trends for keyword: 'Grasim Industries share price'
+2025-07-29 19:54:50,731 - INFO - Successfully fetched Google Trends for keyword: 'Avenue Supermarts stock'
+2025-07-29 19:54:57,282 - INFO - Successfully fetched Google Trends for keyword: 'GRASIM stock'
+2025-07-29 19:55:00,739 - INFO - [DMART.NS] Latest interest: 76.00, Baseline (7-day): 21.86, Change: 247.71%
+2025-07-29 19:55:00,740 - INFO - Spike detected for DMART.NS on 7-day baseline! Increase: 247.71%
+2025-07-29 19:55:01,154 - INFO - No news articles found for '"DMart share price" India' in the last 24 hours.
+2025-07-29 19:55:01,577 - INFO - Plot saved to plots\DMART.NS_trend.png
+2025-07-29 19:55:05,248 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 19:55:05,250 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 19:55:05,253 - INFO - --- Finished processing DMART.NS ---
+
+2025-07-29 19:55:05,253 - INFO - --- Starting processing for: HDFCBANK.NS ---
+2025-07-29 19:55:05,434 - INFO - Successfully fetched yfinance data for ticker: HDFCBANK.NS
+2025-07-29 19:55:07,292 - INFO - [GRASIM.NS] Latest interest: 14.00, Baseline (7-day): 18.36, Change: -23.74%
+2025-07-29 19:55:07,293 - INFO - [GRASIM.NS] Latest interest: 14.00, Baseline (30-day): 10.27, Change: 36.36%
+2025-07-29 19:55:07,293 - INFO - No significant spike for GRASIM.NS.
+2025-07-29 19:55:07,294 - INFO - --- Finished processing GRASIM.NS ---
+
+2025-07-29 19:55:07,294 - INFO - --- Starting processing for: TATAPOWER.NS ---
+2025-07-29 19:55:07,322 - INFO - Successfully fetched Google Trends for keyword: 'HDFC Bank share price'
+2025-07-29 19:55:07,648 - INFO - Successfully fetched yfinance data for ticker: TATAPOWER.NS
+2025-07-29 19:55:09,142 - WARNING - Rate limit hit for 'Tata Power share price'. Waiting for 60 seconds.
+2025-07-29 19:55:18,582 - INFO - Successfully fetched Google Trends for keyword: 'HDFCBANK stock'
+2025-07-29 19:55:28,592 - INFO - [HDFCBANK.NS] Latest interest: 26.00, Baseline (7-day): 24.93, Change: 4.30%
+2025-07-29 19:55:28,592 - INFO - [HDFCBANK.NS] Latest interest: 26.00, Baseline (30-day): 18.68, Change: 39.16%
+2025-07-29 19:55:28,593 - INFO - No significant spike for HDFCBANK.NS.
+2025-07-29 19:55:28,593 - INFO - --- Finished processing HDFCBANK.NS ---
+
+2025-07-29 19:55:28,593 - INFO - --- Starting processing for: CIPLA.NS ---
+2025-07-29 19:55:28,786 - INFO - Successfully fetched yfinance data for ticker: CIPLA.NS
+2025-07-29 19:55:30,667 - INFO - Successfully fetched Google Trends for keyword: 'Cipla share price'
+2025-07-29 19:55:41,912 - WARNING - Rate limit hit for 'CIPLA stock'. Waiting for 60 seconds.
+2025-07-29 19:56:20,847 - INFO - Successfully fetched Google Trends for keyword: 'TATAPOWER stock'
+2025-07-29 19:56:30,860 - INFO - [TATAPOWER.NS] Latest interest: 3.00, Baseline (7-day): 2.29, Change: 31.25%
+2025-07-29 19:56:30,860 - INFO - Spike detected for TATAPOWER.NS on 7-day baseline! Increase: 31.25%
+2025-07-29 19:56:31,268 - INFO - No news articles found for '"Tata Power share price" India' in the last 24 hours.
+2025-07-29 19:56:31,649 - INFO - Plot saved to plots\TATAPOWER.NS_trend.png
+2025-07-29 19:56:34,749 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 19:56:34,751 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 19:56:34,753 - INFO - --- Finished processing TATAPOWER.NS ---
+
+2025-07-29 19:56:34,754 - INFO - --- Starting processing for: SUNPHARMA.NS ---
+2025-07-29 19:56:35,175 - INFO - Successfully fetched yfinance data for ticker: SUNPHARMA.NS
+2025-07-29 19:56:36,189 - WARNING - Rate limit hit for 'Sun Pharma share price'. Waiting for 60 seconds.
+2025-07-29 19:56:51,923 - INFO - [CIPLA.NS] Latest interest: 85.00, Baseline (7-day): 38.14, Change: 122.85%
+2025-07-29 19:56:51,923 - INFO - Spike detected for CIPLA.NS on 7-day baseline! Increase: 122.85%
+2025-07-29 19:56:53,183 - INFO - No news articles found for '"Cipla share price" India' in the last 24 hours.
+2025-07-29 19:56:53,604 - INFO - Plot saved to plots\CIPLA.NS_trend.png
+2025-07-29 19:56:57,585 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 19:56:57,587 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 19:56:57,590 - INFO - --- Finished processing CIPLA.NS ---
+
+2025-07-29 19:56:57,590 - INFO - --- Starting processing for: ONGC.NS ---
+2025-07-29 19:56:57,761 - INFO - Successfully fetched yfinance data for ticker: ONGC.NS
+2025-07-29 19:56:58,863 - WARNING - Rate limit hit for 'ONGC share price'. Waiting for 60 seconds.
+2025-07-29 19:57:47,456 - WARNING - Rate limit hit for 'SUNPHARMA stock'. Waiting for 60 seconds.
+2025-07-29 19:58:10,189 - WARNING - Rate limit hit for 'Oil and Natural Gas Corporation stock'. Waiting for 60 seconds.
+2025-07-29 19:58:57,459 - WARNING - No Google Trends data for SUNPHARMA.NS. Aborting.
+2025-07-29 19:58:57,460 - INFO - --- Starting processing for: INFY.NS ---
+2025-07-29 19:58:58,255 - INFO - Successfully fetched yfinance data for ticker: INFY.NS
+2025-07-29 19:58:58,605 - WARNING - Rate limit hit for 'Infosys share price'. Waiting for 60 seconds.
+2025-07-29 19:59:20,193 - WARNING - No Google Trends data for ONGC.NS. Aborting.
+2025-07-29 19:59:20,194 - INFO - --- Starting processing for: TATAMOTORS.NS ---
+2025-07-29 19:59:20,550 - INFO - Successfully fetched yfinance data for ticker: TATAMOTORS.NS
+2025-07-29 19:59:21,915 - WARNING - Rate limit hit for 'Tata Motors share price'. Waiting for 60 seconds.
+2025-07-29 20:00:10,229 - INFO - Successfully fetched Google Trends for keyword: 'INFY stock'
+2025-07-29 20:00:20,241 - INFO - [INFY.NS] Latest interest: 22.00, Baseline (7-day): 22.43, Change: -1.91%
+2025-07-29 20:00:20,242 - INFO - [INFY.NS] Latest interest: 22.00, Baseline (30-day): 7.83, Change: 180.85%
+2025-07-29 20:00:20,242 - INFO - Spike detected for INFY.NS on 30-day baseline! Increase: 180.85%
+2025-07-29 20:00:21,469 - INFO - No news articles found for '"Infosys share price" India' in the last 24 hours.
+2025-07-29 20:00:21,941 - INFO - Plot saved to plots\INFY.NS_trend.png
+2025-07-29 20:00:24,950 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 20:00:24,951 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 20:00:24,953 - INFO - --- Finished processing INFY.NS ---
+
+2025-07-29 20:00:24,953 - INFO - --- Starting processing for: BAJAJFINSV.NS ---
+2025-07-29 20:00:25,374 - INFO - Successfully fetched yfinance data for ticker: BAJAJFINSV.NS
+2025-07-29 20:00:26,128 - WARNING - Rate limit hit for 'Bajaj Finserv share price'. Waiting for 60 seconds.
+2025-07-29 20:00:33,576 - INFO - Successfully fetched Google Trends for keyword: 'TATAMOTORS stock'
+2025-07-29 20:00:43,584 - INFO - [TATAMOTORS.NS] Latest interest: 0.00, Baseline (7-day): 4.43, Change: -100.00%
+2025-07-29 20:00:43,585 - INFO - [TATAMOTORS.NS] Latest interest: 0.00, Baseline (30-day): 1.03, Change: -100.00%
+2025-07-29 20:00:43,585 - INFO - No significant spike for TATAMOTORS.NS.
+2025-07-29 20:00:43,585 - INFO - --- Finished processing TATAMOTORS.NS ---
+
+2025-07-29 20:00:43,586 - INFO - --- Starting processing for: HINDALCO.NS ---
+2025-07-29 20:00:43,922 - INFO - Successfully fetched yfinance data for ticker: HINDALCO.NS
+2025-07-29 20:00:44,985 - WARNING - Rate limit hit for 'Hindalco Industries share price'. Waiting for 60 seconds.
+2025-07-29 20:01:37,248 - INFO - Successfully fetched Google Trends for keyword: 'BAJAJFINSV stock'
+2025-07-29 20:01:47,251 - WARNING - No Google Trends data for BAJAJFINSV.NS. Aborting.
+2025-07-29 20:01:47,251 - INFO - --- Starting processing for: NYKAA.NS ---
+2025-07-29 20:01:47,969 - INFO - Successfully fetched yfinance data for ticker: NYKAA.NS
+2025-07-29 20:01:48,721 - WARNING - Rate limit hit for 'Nykaa share price'. Waiting for 60 seconds.
+2025-07-29 20:01:56,109 - INFO - Successfully fetched Google Trends for keyword: 'HINDALCO stock'
+2025-07-29 20:02:06,119 - INFO - [HINDALCO.NS] Latest interest: 57.00, Baseline (7-day): 60.43, Change: -5.67%
+2025-07-29 20:02:06,120 - INFO - [HINDALCO.NS] Latest interest: 57.00, Baseline (30-day): 24.47, Change: 132.97%
+2025-07-29 20:02:06,120 - INFO - Spike detected for HINDALCO.NS on 30-day baseline! Increase: 132.97%
+2025-07-29 20:02:06,533 - INFO - No news articles found for '"Hindalco Industries share price" India' in the last 24 hours.
+2025-07-29 20:02:06,948 - INFO - Plot saved to plots\HINDALCO.NS_trend.png
+2025-07-29 20:02:09,605 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 20:02:09,607 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 20:02:09,610 - INFO - --- Finished processing HINDALCO.NS ---
+
+2025-07-29 20:02:09,610 - INFO - --- Starting processing for: SAIL.NS ---
+2025-07-29 20:02:09,955 - INFO - Successfully fetched yfinance data for ticker: SAIL.NS
+2025-07-29 20:02:10,832 - WARNING - Rate limit hit for 'SAIL share price'. Waiting for 60 seconds.
+2025-07-29 20:02:59,833 - WARNING - Rate limit hit for 'FSN E-Commerce stock'. Waiting for 60 seconds.
+2025-07-29 20:03:22,106 - WARNING - Rate limit hit for 'Steel Authority of India stock'. Waiting for 60 seconds.
+2025-07-29 20:04:09,838 - WARNING - No Google Trends data for NYKAA.NS. Aborting.
+2025-07-29 20:04:09,838 - INFO - --- Starting processing for: POWERGRID.NS ---
+2025-07-29 20:04:10,579 - INFO - Successfully fetched yfinance data for ticker: POWERGRID.NS
+2025-07-29 20:04:11,076 - WARNING - Rate limit hit for 'Power Grid Corp share price'. Waiting for 60 seconds.
+2025-07-29 20:04:32,108 - WARNING - No Google Trends data for SAIL.NS. Aborting.
+2025-07-29 20:04:32,109 - INFO - --- Starting processing for: IDEA.NS ---
+2025-07-29 20:04:32,414 - INFO - Successfully fetched yfinance data for ticker: IDEA.NS
+2025-07-29 20:04:33,573 - WARNING - Rate limit hit for 'Vodafone Idea share price'. Waiting for 60 seconds.
+2025-07-29 20:05:22,551 - INFO - Successfully fetched Google Trends for keyword: 'POWERGRID stock'
+2025-07-29 20:05:32,560 - INFO - [POWERGRID.NS] Latest interest: 0.00, Baseline (7-day): 47.71, Change: -100.00%
+2025-07-29 20:05:32,561 - INFO - [POWERGRID.NS] Latest interest: 0.00, Baseline (30-day): 16.50, Change: -100.00%
+2025-07-29 20:05:32,561 - INFO - No significant spike for POWERGRID.NS.
+2025-07-29 20:05:32,562 - INFO - --- Finished processing POWERGRID.NS ---
+
+2025-07-29 20:05:32,562 - INFO - --- Starting processing for: ITC.NS ---
+2025-07-29 20:05:32,990 - INFO - Successfully fetched yfinance data for ticker: ITC.NS
+2025-07-29 20:05:33,947 - WARNING - Rate limit hit for 'ITC share price'. Waiting for 60 seconds.
+2025-07-29 20:05:45,082 - INFO - Successfully fetched Google Trends for keyword: 'IDEA stock'
+2025-07-29 20:05:55,091 - INFO - [IDEA.NS] Latest interest: 32.00, Baseline (7-day): 22.86, Change: 40.00%
+2025-07-29 20:05:55,091 - INFO - Spike detected for IDEA.NS on 7-day baseline! Increase: 40.00%
+2025-07-29 20:05:56,328 - INFO - No news articles found for '"Vodafone Idea share price" India' in the last 24 hours.
+2025-07-29 20:05:56,797 - INFO - Plot saved to plots\IDEA.NS_trend.png
+2025-07-29 20:06:00,215 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 20:06:00,217 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 20:06:00,219 - INFO - --- Finished processing IDEA.NS ---
+
+2025-07-29 20:06:00,220 - INFO - --- Starting processing for: BPCL.NS ---
+2025-07-29 20:06:00,572 - INFO - Successfully fetched yfinance data for ticker: BPCL.NS
+2025-07-29 20:06:01,798 - WARNING - Rate limit hit for 'BPCL share price'. Waiting for 60 seconds.
+2025-07-29 20:06:45,399 - INFO - Successfully fetched Google Trends for keyword: 'ITC stock'
+2025-07-29 20:06:55,409 - INFO - [ITC.NS] Latest interest: 37.00, Baseline (7-day): 30.57, Change: 21.03%
+2025-07-29 20:06:55,410 - INFO - [ITC.NS] Latest interest: 37.00, Baseline (30-day): 27.43, Change: 34.87%
+2025-07-29 20:06:55,410 - INFO - No significant spike for ITC.NS.
+2025-07-29 20:06:55,411 - INFO - --- Finished processing ITC.NS ---
+
+2025-07-29 20:06:55,411 - INFO - --- Starting processing for: ASIANPAINT.NS ---
+2025-07-29 20:06:56,008 - INFO - Successfully fetched yfinance data for ticker: ASIANPAINT.NS
+2025-07-29 20:06:56,673 - WARNING - Rate limit hit for 'Asian Paints share price'. Waiting for 60 seconds.
+2025-07-29 20:07:13,352 - INFO - Successfully fetched Google Trends for keyword: 'Bharat Petroleum stock'
+2025-07-29 20:07:23,362 - INFO - [BPCL.NS] Latest interest: 0.00, Baseline (7-day): 23.86, Change: -100.00%
+2025-07-29 20:07:23,363 - INFO - [BPCL.NS] Latest interest: 0.00, Baseline (30-day): 8.90, Change: -100.00%
+2025-07-29 20:07:23,363 - INFO - No significant spike for BPCL.NS.
+2025-07-29 20:07:23,364 - INFO - --- Finished processing BPCL.NS ---
+
+2025-07-29 20:07:23,364 - INFO - --- Starting processing for: HDFCLIFE.NS ---
+2025-07-29 20:07:23,798 - INFO - Successfully fetched yfinance data for ticker: HDFCLIFE.NS
+2025-07-29 20:07:24,903 - WARNING - Rate limit hit for 'HDFC Life share price'. Waiting for 60 seconds.
+2025-07-29 20:08:08,321 - INFO - Successfully fetched Google Trends for keyword: 'ASIANPAINT stock'
+2025-07-29 20:08:18,324 - WARNING - No Google Trends data for ASIANPAINT.NS. Aborting.
+2025-07-29 20:08:18,325 - INFO - --- Starting processing for: KOTAKBANK.NS ---
+2025-07-29 20:08:18,976 - INFO - Successfully fetched yfinance data for ticker: KOTAKBANK.NS
+2025-07-29 20:08:19,629 - WARNING - Rate limit hit for 'Kotak Mahindra Bank share price'. Waiting for 60 seconds.
+2025-07-29 20:08:36,294 - INFO - Successfully fetched Google Trends for keyword: 'HDFCLIFE stock'
+2025-07-29 20:08:46,303 - INFO - [HDFCLIFE.NS] Latest interest: 0.00, Baseline (7-day): 14.29, Change: -100.00%
+2025-07-29 20:08:46,304 - INFO - [HDFCLIFE.NS] Latest interest: 0.00, Baseline (30-day): 3.33, Change: -100.00%
+2025-07-29 20:08:46,304 - INFO - No significant spike for HDFCLIFE.NS.
+2025-07-29 20:08:46,304 - INFO - --- Finished processing HDFCLIFE.NS ---
+
+2025-07-29 20:08:46,305 - INFO - --- Starting processing for: ETERNAL.NS ---
+2025-07-29 20:08:46,637 - INFO - Successfully fetched yfinance data for ticker: ETERNAL.NS
+2025-07-29 20:08:47,717 - WARNING - Rate limit hit for 'Zomato share price'. Waiting for 60 seconds.
+2025-07-29 20:09:30,805 - WARNING - Rate limit hit for 'KOTAKBANK stock'. Waiting for 60 seconds.
+2025-07-29 20:09:59,020 - WARNING - Rate limit hit for 'Zomato stock'. Waiting for 60 seconds.
+2025-07-29 20:10:40,807 - WARNING - No Google Trends data for KOTAKBANK.NS. Aborting.
+2025-07-29 20:10:40,808 - INFO - --- Starting processing for: JSWSTEEL.NS ---
+2025-07-29 20:10:41,608 - INFO - Successfully fetched yfinance data for ticker: JSWSTEEL.NS
+2025-07-29 20:10:41,656 - WARNING - Rate limit hit for 'JSW Steel share price'. Waiting for 60 seconds.
+2025-07-29 20:11:09,024 - WARNING - No Google Trends data for ETERNAL.NS. Aborting.
+2025-07-29 20:11:09,025 - INFO - --- Starting processing for: AXISBANK.NS ---
+2025-07-29 20:11:09,895 - INFO - Successfully fetched yfinance data for ticker: AXISBANK.NS
+2025-07-29 20:11:10,383 - WARNING - Rate limit hit for 'Axis Bank share price'. Waiting for 60 seconds.
+2025-07-29 20:11:52,735 - WARNING - Rate limit hit for 'JSWSTEEL stock'. Waiting for 60 seconds.
+2025-07-29 20:12:21,500 - WARNING - Rate limit hit for 'AXISBANK stock'. Waiting for 60 seconds.
+2025-07-29 20:13:02,739 - WARNING - No Google Trends data for JSWSTEEL.NS. Aborting.
+2025-07-29 20:13:02,739 - INFO - --- Starting processing for: BAJAJ-AUTO.NS ---
+2025-07-29 20:13:03,385 - INFO - Successfully fetched yfinance data for ticker: BAJAJ-AUTO.NS
+2025-07-29 20:13:04,036 - WARNING - Rate limit hit for 'Bajaj Auto share price'. Waiting for 60 seconds.
+2025-07-29 20:13:31,504 - WARNING - No Google Trends data for AXISBANK.NS. Aborting.
+2025-07-29 20:13:31,505 - INFO - --- Starting processing for: DRREDDY.NS ---
+2025-07-29 20:13:32,166 - INFO - Successfully fetched yfinance data for ticker: DRREDDY.NS
+2025-07-29 20:13:32,684 - WARNING - Rate limit hit for 'Dr Reddy's Laboratories share price'. Waiting for 60 seconds.
+2025-07-29 20:14:15,561 - INFO - Successfully fetched Google Trends for keyword: 'BAJAJ-AUTO stock'
+2025-07-29 20:14:25,571 - INFO - No significant spike for BAJAJ-AUTO.NS.
+2025-07-29 20:14:25,571 - INFO - --- Finished processing BAJAJ-AUTO.NS ---
+
+2025-07-29 20:14:25,571 - INFO - --- Starting processing for: YESBANK.NS ---
+2025-07-29 20:14:25,888 - INFO - Successfully fetched yfinance data for ticker: YESBANK.NS
+2025-07-29 20:14:26,898 - WARNING - Rate limit hit for 'Yes Bank share price'. Waiting for 60 seconds.
+2025-07-29 20:14:44,108 - WARNING - Rate limit hit for 'DRREDDY stock'. Waiting for 60 seconds.
+2025-07-29 20:15:38,180 - WARNING - Rate limit hit for 'YESBANK stock'. Waiting for 60 seconds.
+2025-07-29 20:15:54,111 - WARNING - No Google Trends data for DRREDDY.NS. Aborting.
+2025-07-29 20:15:54,112 - INFO - --- Starting processing for: PNB.NS ---
+2025-07-29 20:15:54,462 - INFO - Successfully fetched yfinance data for ticker: PNB.NS
+2025-07-29 20:15:55,321 - WARNING - Rate limit hit for 'PNB share price'. Waiting for 60 seconds.
+2025-07-29 20:16:48,183 - WARNING - No Google Trends data for YESBANK.NS. Aborting.
+2025-07-29 20:16:48,183 - INFO - --- Starting processing for: ICICIBANK.NS ---
+2025-07-29 20:16:48,663 - INFO - Successfully fetched yfinance data for ticker: ICICIBANK.NS
+2025-07-29 20:16:49,395 - WARNING - Rate limit hit for 'ICICI Bank share price'. Waiting for 60 seconds.
+2025-07-29 20:17:06,651 - WARNING - Rate limit hit for 'Punjab National Bank stock'. Waiting for 60 seconds.
+2025-07-29 20:18:00,722 - WARNING - Rate limit hit for 'ICICI stock price'. Waiting for 60 seconds.
+2025-07-29 20:18:16,655 - WARNING - No Google Trends data for PNB.NS. Aborting.
+2025-07-29 20:18:16,656 - INFO - --- Starting processing for: NTPC.NS ---
+2025-07-29 20:18:17,219 - INFO - Successfully fetched yfinance data for ticker: NTPC.NS
+2025-07-29 20:18:17,879 - WARNING - Rate limit hit for 'NTPC share price'. Waiting for 60 seconds.
+2025-07-29 20:25:02,764 - WARNING - No Google Trends data for ICICIBANK.NS. Aborting.
+2025-07-29 20:25:02,765 - INFO - --- Starting processing for: TCS.NS ---
+2025-07-29 20:25:03,145 - INFO - Successfully fetched yfinance data for ticker: TCS.NS
+2025-07-29 20:25:03,895 - WARNING - Rate limit hit for 'NTPC stock'. Waiting for 60 seconds.
+2025-07-29 20:25:04,129 - WARNING - Rate limit hit for 'TCS share price'. Waiting for 60 seconds.
+2025-07-29 20:26:13,898 - WARNING - No Google Trends data for NTPC.NS. Aborting.
+2025-07-29 20:26:13,899 - INFO - --- Starting processing for: M&M.NS ---
+2025-07-29 20:26:17,090 - WARNING - Rate limit hit for 'Mahindra and Mahindra share price'. Waiting for 60 seconds.
+2025-07-29 20:26:17,113 - INFO - Successfully fetched yfinance data for ticker: M&M.NS
+2025-07-29 20:26:18,946 - INFO - Successfully fetched Google Trends for keyword: 'Tata Consultancy Services stock'
+2025-07-29 20:26:28,957 - INFO - [TCS.NS] Latest interest: 85.00, Baseline (7-day): 13.14, Change: 546.74%
+2025-07-29 20:26:28,958 - INFO - Spike detected for TCS.NS on 7-day baseline! Increase: 546.74%
+2025-07-29 20:26:35,600 - INFO - No news articles found for '"TCS share price" India' in the last 24 hours.
+2025-07-29 20:26:36,011 - INFO - Plot saved to plots\TCS.NS_trend.png
+2025-07-29 20:26:39,492 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 20:26:39,494 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 20:26:39,496 - INFO - --- Finished processing TCS.NS ---
+
+2025-07-29 20:26:39,496 - INFO - --- Starting processing for: COALINDIA.NS ---
+2025-07-29 20:26:39,708 - INFO - Successfully fetched yfinance data for ticker: COALINDIA.NS
+2025-07-29 20:26:41,074 - WARNING - Rate limit hit for 'Coal India share price'. Waiting for 60 seconds.
+2025-07-29 20:27:29,705 - INFO - Successfully fetched Google Trends for keyword: 'M&M stock'
+2025-07-29 20:27:39,715 - INFO - [M&M.NS] Latest interest: 59.00, Baseline (7-day): 64.71, Change: -8.83%
+2025-07-29 20:27:39,716 - INFO - [M&M.NS] Latest interest: 59.00, Baseline (30-day): 26.83, Change: 119.88%
+2025-07-29 20:27:39,717 - INFO - Spike detected for M&M.NS on 30-day baseline! Increase: 119.88%
+2025-07-29 20:27:40,933 - INFO - No news articles found for '"Mahindra and Mahindra share price" India' in the last 24 hours.
+2025-07-29 20:27:41,365 - INFO - Plot saved to plots\M&M.NS_trend.png
+2025-07-29 20:27:45,029 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-29 20:27:45,031 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-29 20:27:45,034 - INFO - --- Finished processing M&M.NS ---
+
+2025-07-29 20:27:45,034 - INFO - --- Starting processing for: HINDUNILVR.NS ---
+2025-07-29 20:27:45,264 - INFO - Successfully fetched yfinance data for ticker: HINDUNILVR.NS
+2025-07-29 20:27:46,872 - WARNING - Rate limit hit for 'Hindustan Unilever stock'. Waiting for 60 seconds.
+2025-07-29 20:27:52,424 - INFO - Successfully fetched Google Trends for keyword: 'COALINDIA stock'
+2025-07-29 20:28:02,433 - INFO - No significant spike for COALINDIA.NS.
+2025-07-29 20:28:02,433 - INFO - --- Finished processing COALINDIA.NS ---
+
+2025-07-29 20:28:02,434 - INFO - --- Starting processing for: TITAN.NS ---
+2025-07-29 20:28:02,600 - INFO - Successfully fetched yfinance data for ticker: TITAN.NS
+2025-07-29 20:28:03,667 - WARNING - Rate limit hit for 'Titan Company share price'. Waiting for 60 seconds.
+2025-07-31 10:55:29,701 - INFO - Starting stock trend analysis bot...
+2025-07-31 10:55:29,740 - WARNING - WARNING: PERPLEXITY_API_KEY not found. AI summary will be disabled.
+2025-07-31 10:55:29,774 - INFO - --- Starting processing for: ETERNAL.NS ---
+2025-07-31 10:55:29,790 - INFO - --- Starting processing for: IDEA.NS ---
+2025-07-31 10:55:33,264 - INFO - Successfully fetched Google Trends for keyword: 'Zomato share price'
+2025-07-31 10:55:33,555 - INFO - Successfully fetched Google Trends for keyword: 'Vodafone Idea share price'
+2025-07-31 10:55:35,128 - INFO - Successfully fetched yfinance data for ticker: ETERNAL.NS
+2025-07-31 10:55:35,129 - INFO - Successfully fetched yfinance data for ticker: IDEA.NS
+2025-07-31 10:55:45,771 - INFO - Successfully fetched Google Trends for keyword: 'Zomato stock'
+2025-07-31 10:55:46,023 - INFO - Successfully fetched Google Trends for keyword: 'IDEA stock'
+2025-07-31 10:55:55,796 - INFO - [ETERNAL.NS] Latest interest: 27.50, Baseline (7-day): 34.00, Change: -19.12%
+2025-07-31 10:55:55,797 - INFO - [ETERNAL.NS] Latest interest: 27.50, Baseline (30-day): 20.98, Change: 31.06%
+2025-07-31 10:55:55,797 - INFO - No significant spike for ETERNAL.NS.
+2025-07-31 10:55:55,797 - INFO - --- Finished processing ETERNAL.NS ---
+
+2025-07-31 10:55:55,798 - INFO - --- Starting processing for: IRCTC.NS ---
+2025-07-31 10:55:55,984 - INFO - Successfully fetched yfinance data for ticker: IRCTC.NS
+2025-07-31 10:55:56,035 - INFO - [IDEA.NS] Latest interest: 33.50, Baseline (7-day): 28.00, Change: 19.64%
+2025-07-31 10:55:56,035 - INFO - [IDEA.NS] Latest interest: 33.50, Baseline (30-day): 31.32, Change: 6.97%
+2025-07-31 10:55:56,036 - INFO - No significant spike for IDEA.NS.
+2025-07-31 10:55:56,036 - INFO - --- Finished processing IDEA.NS ---
+
+2025-07-31 10:55:56,036 - INFO - --- Starting processing for: RELIANCE.NS ---
+2025-07-31 10:55:56,226 - INFO - Successfully fetched yfinance data for ticker: RELIANCE.NS
+2025-07-31 10:55:57,616 - WARNING - Rate limit hit for 'Reliance Industries stock'. Waiting for 60 seconds.
+2025-07-31 10:55:57,636 - INFO - Successfully fetched Google Trends for keyword: 'IRCTC share price'
+2025-07-31 10:56:09,775 - INFO - Successfully fetched Google Trends for keyword: 'IRCTC stock'
+2025-07-31 10:56:19,787 - INFO - [IRCTC.NS] Latest interest: 39.50, Baseline (7-day): 30.00, Change: 31.67%
+2025-07-31 10:56:19,788 - INFO - Spike detected for IRCTC.NS on 7-day baseline! Increase: 31.67%
+2025-07-31 10:56:21,343 - INFO - No news articles found for '"IRCTC share price" India' in the last 24 hours.
+2025-07-31 10:56:21,929 - INFO - Plot saved to plots\IRCTC.NS_trend.png
+2025-07-31 10:56:25,569 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-31 10:56:25,572 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-31 10:56:25,574 - INFO - --- Finished processing IRCTC.NS ---
+
+2025-07-31 10:56:25,575 - INFO - --- Starting processing for: HINDALCO.NS ---
+2025-07-31 10:56:25,796 - INFO - Successfully fetched yfinance data for ticker: HINDALCO.NS
+2025-07-31 10:56:27,610 - INFO - Successfully fetched Google Trends for keyword: 'Hindalco Industries share price'
+2025-07-31 10:56:39,578 - INFO - Successfully fetched Google Trends for keyword: 'HINDALCO stock'
+2025-07-31 10:56:49,590 - INFO - [HINDALCO.NS] Latest interest: 26.50, Baseline (7-day): 24.29, Change: 9.12%
+2025-07-31 10:56:49,591 - INFO - [HINDALCO.NS] Latest interest: 26.50, Baseline (30-day): 10.78, Change: 145.75%
+2025-07-31 10:56:49,591 - INFO - Spike detected for HINDALCO.NS on 30-day baseline! Increase: 145.75%
+2025-07-31 10:56:50,160 - INFO - No news articles found for '"Hindalco Industries share price" India' in the last 24 hours.
+2025-07-31 10:56:50,583 - INFO - Plot saved to plots\HINDALCO.NS_trend.png
+2025-07-31 10:56:54,638 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-31 10:56:54,640 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-31 10:56:54,641 - INFO - --- Finished processing HINDALCO.NS ---
+
+2025-07-31 10:56:54,642 - INFO - --- Starting processing for: ULTRACEMCO.NS ---
+2025-07-31 10:56:55,055 - INFO - Successfully fetched yfinance data for ticker: ULTRACEMCO.NS
+2025-07-31 10:56:58,609 - WARNING - Rate limit hit for 'UltraTech Cement share price'. Waiting for 60 seconds.
+2025-07-31 10:57:09,191 - INFO - Successfully fetched Google Trends for keyword: 'RIL share price'
+2025-07-31 10:57:19,202 - INFO - [RELIANCE.NS] Latest interest: 48.00, Baseline (7-day): 38.71, Change: 23.99%
+2025-07-31 10:57:19,203 - INFO - [RELIANCE.NS] Latest interest: 48.00, Baseline (30-day): 45.10, Change: 6.43%
+2025-07-31 10:57:19,203 - INFO - No significant spike for RELIANCE.NS.
+2025-07-31 10:57:19,203 - INFO - --- Finished processing RELIANCE.NS ---
+
+2025-07-31 10:57:19,203 - INFO - --- Starting processing for: HCLTECH.NS ---
+2025-07-31 10:57:19,461 - INFO - Successfully fetched yfinance data for ticker: HCLTECH.NS
+2025-07-31 10:57:23,643 - INFO - Successfully fetched Google Trends for keyword: 'HCL Tech share price'
+2025-07-31 10:57:35,719 - INFO - Successfully fetched Google Trends for keyword: 'HCLTECH stock'
+2025-07-31 10:57:45,726 - INFO - [HCLTECH.NS] Latest interest: 14.50, Baseline (7-day): 20.29, Change: -28.52%
+2025-07-31 10:57:45,727 - INFO - [HCLTECH.NS] Latest interest: 14.50, Baseline (30-day): 18.40, Change: -21.20%
+2025-07-31 10:57:45,728 - INFO - No significant spike for HCLTECH.NS.
+2025-07-31 10:57:45,728 - INFO - --- Finished processing HCLTECH.NS ---
+
+2025-07-31 10:57:45,728 - INFO - --- Starting processing for: SBIN.NS ---
+2025-07-31 10:57:46,047 - INFO - Successfully fetched yfinance data for ticker: SBIN.NS
+2025-07-31 10:57:48,295 - INFO - Successfully fetched Google Trends for keyword: 'SBI share price'
+2025-07-31 11:21:54,743 - INFO - Starting stock trend analysis bot...
+2025-07-31 11:21:54,783 - WARNING - WARNING: PERPLEXITY_API_KEY not found. AI summary will be disabled.
+2025-07-31 11:21:54,796 - INFO - --- Starting processing for: CIPLA.NS ---
+2025-07-31 11:21:54,828 - INFO - --- Starting processing for: DMART.NS ---
+2025-07-31 11:21:56,735 - INFO - Successfully fetched Google Trends for keyword: 'Cipla share price'
+2025-07-31 11:21:56,923 - INFO - Successfully fetched Google Trends for keyword: 'DMart share price'
+2025-07-31 11:21:59,835 - INFO - Successfully fetched yfinance data for ticker: DMART.NS
+2025-07-31 11:21:59,895 - INFO - Successfully fetched yfinance data for ticker: CIPLA.NS
+2025-07-31 11:22:08,091 - INFO - Successfully fetched Google Trends for keyword: 'CIPLA stock'
+2025-07-31 11:22:08,191 - INFO - Successfully fetched Google Trends for keyword: 'Avenue Supermarts stock'
+2025-07-31 11:22:18,113 - INFO - [CIPLA.NS] Latest interest: 39.50, Baseline (7-day): 44.43, Change: -11.09%
+2025-07-31 11:22:18,114 - INFO - [CIPLA.NS] Latest interest: 39.50, Baseline (30-day): 25.43, Change: 55.31%
+2025-07-31 11:22:18,114 - INFO - Spike detected for CIPLA.NS on 30-day baseline! Increase: 55.31%
+2025-07-31 11:22:18,200 - INFO - [DMART.NS] Latest interest: 46.00, Baseline (7-day): 12.64, Change: 263.84%
+2025-07-31 11:22:18,200 - INFO - Spike detected for DMART.NS on 7-day baseline! Increase: 263.84%
+2025-07-31 11:22:19,427 - INFO - No news articles found for '"DMart share price" India' in the last 24 hours.
+2025-07-31 11:22:19,427 - INFO - No news articles found for '"Cipla share price" India' in the last 24 hours.
+2025-07-31 11:22:20,688 - INFO - Plot saved to plots\DMART.NS_trend.png
+2025-07-31 11:22:20,840 - INFO - Plot saved to plots\CIPLA.NS_trend.png
+2025-07-31 11:22:25,865 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-31 11:22:25,866 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-31 11:22:25,867 - INFO - --- Finished processing CIPLA.NS ---
+
+2025-07-31 11:22:25,868 - INFO - --- Starting processing for: ONGC.NS ---
+2025-07-31 11:22:25,984 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-31 11:22:25,984 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-31 11:22:25,986 - INFO - --- Finished processing DMART.NS ---
+
+2025-07-31 11:22:25,986 - INFO - --- Starting processing for: HDFCBANK.NS ---
+2025-07-31 11:22:26,260 - INFO - Successfully fetched yfinance data for ticker: HDFCBANK.NS
+2025-07-31 11:22:26,353 - INFO - Successfully fetched yfinance data for ticker: ONGC.NS
+2025-07-31 11:22:27,773 - INFO - Successfully fetched Google Trends for keyword: 'ONGC share price'
+2025-07-31 11:22:27,818 - INFO - Successfully fetched Google Trends for keyword: 'HDFC Bank share price'
+2025-07-31 11:22:38,693 - INFO - Successfully fetched Google Trends for keyword: 'Oil and Natural Gas Corporation stock'
+2025-07-31 11:22:39,014 - INFO - Successfully fetched Google Trends for keyword: 'HDFCBANK stock'
+2025-07-31 11:22:48,704 - INFO - [ONGC.NS] Latest interest: 36.00, Baseline (7-day): 28.57, Change: 26.00%
+2025-07-31 11:22:48,705 - INFO - [ONGC.NS] Latest interest: 36.00, Baseline (30-day): 34.53, Change: 4.25%
+2025-07-31 11:22:48,705 - INFO - No significant spike for ONGC.NS.
+2025-07-31 11:22:48,705 - INFO - --- Finished processing ONGC.NS ---
+
+2025-07-31 11:22:48,705 - INFO - --- Starting processing for: KOTAKBANK.NS ---
+2025-07-31 11:22:48,952 - INFO - Successfully fetched yfinance data for ticker: KOTAKBANK.NS
+2025-07-31 11:22:49,023 - INFO - [HDFCBANK.NS] Latest interest: 58.50, Baseline (7-day): 41.50, Change: 40.96%
+2025-07-31 11:22:49,024 - INFO - Spike detected for HDFCBANK.NS on 7-day baseline! Increase: 40.96%
+2025-07-31 11:22:50,050 - INFO - No news articles found for '"HDFC Bank share price" India' in the last 24 hours.
+2025-07-31 11:22:50,469 - INFO - Plot saved to plots\HDFCBANK.NS_trend.png
+2025-07-31 11:22:50,588 - INFO - Successfully fetched Google Trends for keyword: 'Kotak Mahindra Bank share price'
+2025-07-31 11:22:53,739 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-31 11:22:53,743 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-31 11:22:53,746 - INFO - --- Finished processing HDFCBANK.NS ---
+
+2025-07-31 11:22:53,746 - INFO - --- Starting processing for: ADANIENT.NS ---
+2025-07-31 11:22:54,004 - INFO - Successfully fetched yfinance data for ticker: ADANIENT.NS
+2025-07-31 11:22:55,643 - INFO - Successfully fetched Google Trends for keyword: 'Adani Enterprises share price'
+2025-07-31 11:23:01,724 - INFO - Successfully fetched Google Trends for keyword: 'KOTAKBANK stock'
+2025-07-31 11:23:06,860 - INFO - Successfully fetched Google Trends for keyword: 'ADANIENT stock'
+2025-07-31 11:23:11,734 - INFO - [KOTAKBANK.NS] Latest interest: 31.00, Baseline (7-day): 32.86, Change: -5.65%
+2025-07-31 11:23:11,735 - INFO - [KOTAKBANK.NS] Latest interest: 31.00, Baseline (30-day): 22.27, Change: 39.22%
+2025-07-31 11:23:11,736 - INFO - No significant spike for KOTAKBANK.NS.
+2025-07-31 11:23:11,736 - INFO - --- Finished processing KOTAKBANK.NS ---
+
+2025-07-31 11:23:11,736 - INFO - --- Starting processing for: HINDALCO.NS ---
+2025-07-31 11:23:11,901 - INFO - Successfully fetched yfinance data for ticker: HINDALCO.NS
+2025-07-31 11:23:13,623 - INFO - Successfully fetched Google Trends for keyword: 'Hindalco Industries share price'
+2025-07-31 11:23:16,868 - INFO - [ADANIENT.NS] Latest interest: 38.00, Baseline (7-day): 30.71, Change: 23.72%
+2025-07-31 11:23:16,869 - INFO - [ADANIENT.NS] Latest interest: 38.00, Baseline (30-day): 35.70, Change: 6.44%
+2025-07-31 11:23:16,869 - INFO - No significant spike for ADANIENT.NS.
+2025-07-31 11:23:16,870 - INFO - --- Finished processing ADANIENT.NS ---
+
+2025-07-31 11:23:16,870 - INFO - --- Starting processing for: ITC.NS ---
+2025-07-31 11:23:17,200 - INFO - Successfully fetched yfinance data for ticker: ITC.NS
+2025-07-31 11:23:18,957 - INFO - Successfully fetched Google Trends for keyword: 'ITC share price'
+2025-07-31 11:23:24,883 - INFO - Successfully fetched Google Trends for keyword: 'HINDALCO stock'
+2025-07-31 11:23:30,307 - INFO - Successfully fetched Google Trends for keyword: 'ITC stock'
+2025-07-31 11:23:34,896 - INFO - [HINDALCO.NS] Latest interest: 35.50, Baseline (7-day): 35.93, Change: -1.19%
+2025-07-31 11:23:34,897 - INFO - [HINDALCO.NS] Latest interest: 35.50, Baseline (30-day): 16.00, Change: 121.88%
+2025-07-31 11:23:34,897 - INFO - Spike detected for HINDALCO.NS on 30-day baseline! Increase: 121.88%
+2025-07-31 11:23:35,320 - INFO - No news articles found for '"Hindalco Industries share price" India' in the last 24 hours.
+2025-07-31 11:23:35,822 - INFO - Plot saved to plots\HINDALCO.NS_trend.png
+2025-07-31 11:23:38,992 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-31 11:23:38,995 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-31 11:23:38,998 - INFO - --- Finished processing HINDALCO.NS ---
+
+2025-07-31 11:23:38,998 - INFO - --- Starting processing for: BAJFINANCE.NS ---
+2025-07-31 11:23:39,463 - INFO - Successfully fetched yfinance data for ticker: BAJFINANCE.NS
+2025-07-31 11:23:40,320 - INFO - [ITC.NS] Latest interest: 44.50, Baseline (7-day): 33.43, Change: 33.12%
+2025-07-31 11:23:40,320 - INFO - Spike detected for ITC.NS on 7-day baseline! Increase: 33.12%
+2025-07-31 11:23:41,080 - INFO - Successfully fetched Google Trends for keyword: 'Bajaj Finance share price'
+2025-07-31 11:23:41,457 - INFO - No news articles found for '"ITC share price" India' in the last 24 hours.
+2025-07-31 11:23:41,875 - INFO - Plot saved to plots\ITC.NS_trend.png
+2025-07-31 11:23:48,360 - ERROR - Failed to send Telegram alert: Timed out
+2025-07-31 11:23:48,361 - INFO - --- Finished processing ITC.NS ---
+
+2025-07-31 11:23:48,361 - INFO - --- Starting processing for: BPCL.NS ---
+2025-07-31 11:23:48,570 - INFO - Successfully fetched yfinance data for ticker: BPCL.NS
+2025-07-31 11:23:50,281 - INFO - Successfully fetched Google Trends for keyword: 'BPCL share price'
+2025-07-31 11:23:52,511 - INFO - Successfully fetched Google Trends for keyword: 'BAJFINANCE stock'
+2025-07-31 11:24:01,672 - INFO - Successfully fetched Google Trends for keyword: 'Bharat Petroleum stock'
+2025-07-31 11:24:02,520 - INFO - [BAJFINANCE.NS] Latest interest: 43.00, Baseline (7-day): 41.14, Change: 4.51%
+2025-07-31 11:24:02,521 - INFO - [BAJFINANCE.NS] Latest interest: 43.00, Baseline (30-day): 37.50, Change: 14.67%
+2025-07-31 11:24:02,521 - INFO - No significant spike for BAJFINANCE.NS.
+2025-07-31 11:24:02,521 - INFO - --- Finished processing BAJFINANCE.NS ---
+
+2025-07-31 11:24:02,522 - INFO - --- Starting processing for: BHARTIARTL.NS ---
+2025-07-31 11:24:03,278 - INFO - Successfully fetched yfinance data for ticker: BHARTIARTL.NS
+2025-07-31 11:24:04,522 - INFO - Successfully fetched Google Trends for keyword: 'Bharti Airtel share price'
+2025-07-31 11:24:11,681 - INFO - [BPCL.NS] Latest interest: 20.50, Baseline (7-day): 21.07, Change: -2.71%
+2025-07-31 11:24:11,682 - INFO - [BPCL.NS] Latest interest: 20.50, Baseline (30-day): 22.12, Change: -7.31%
+2025-07-31 11:24:11,682 - INFO - No significant spike for BPCL.NS.
+2025-07-31 11:24:11,683 - INFO - --- Finished processing BPCL.NS ---
+
+2025-07-31 11:24:11,683 - INFO - --- Starting processing for: SBIN.NS ---
+2025-07-31 11:24:11,955 - INFO - Successfully fetched yfinance data for ticker: SBIN.NS
+2025-07-31 11:24:13,618 - INFO - Successfully fetched Google Trends for keyword: 'SBI share price'
+2025-07-31 11:24:15,915 - INFO - Successfully fetched Google Trends for keyword: 'Airtel stock'
+2025-07-31 11:24:25,206 - INFO - Successfully fetched Google Trends for keyword: 'State Bank of India stock'
+2025-07-31 11:24:25,927 - INFO - [BHARTIARTL.NS] Latest interest: 35.00, Baseline (7-day): 29.93, Change: 16.95%
+2025-07-31 11:24:25,928 - INFO - [BHARTIARTL.NS] Latest interest: 35.00, Baseline (30-day): 26.48, Change: 32.16%
+2025-07-31 11:24:25,929 - INFO - No significant spike for BHARTIARTL.NS.
+2025-07-31 11:24:25,929 - INFO - --- Finished processing BHARTIARTL.NS ---
+
+2025-07-31 11:24:25,929 - INFO - --- Starting processing for: NYKAA.NS ---
+2025-07-31 11:24:26,425 - INFO - Successfully fetched yfinance data for ticker: NYKAA.NS
+2025-07-31 11:24:27,761 - INFO - Successfully fetched Google Trends for keyword: 'Nykaa share price'
+2025-07-31 11:24:35,216 - INFO - [SBIN.NS] Latest interest: 43.00, Baseline (7-day): 42.79, Change: 0.50%
+2025-07-31 11:24:35,217 - INFO - [SBIN.NS] Latest interest: 43.00, Baseline (30-day): 33.62, Change: 27.91%
+2025-07-31 11:24:35,217 - INFO - No significant spike for SBIN.NS.
+2025-07-31 11:24:35,218 - INFO - --- Finished processing SBIN.NS ---
+
+2025-07-31 11:24:35,218 - INFO - --- Starting processing for: POWERGRID.NS ---
+2025-07-31 11:24:35,503 - INFO - Successfully fetched yfinance data for ticker: POWERGRID.NS
+2025-07-31 11:24:37,073 - INFO - Successfully fetched Google Trends for keyword: 'Power Grid Corp share price'
+2025-07-31 11:24:39,105 - INFO - Successfully fetched Google Trends for keyword: 'FSN E-Commerce stock'
+2025-07-31 11:24:48,647 - INFO - Successfully fetched Google Trends for keyword: 'POWERGRID stock'
+2025-07-31 11:24:49,114 - INFO - [NYKAA.NS] Latest interest: 38.00, Baseline (7-day): 31.71, Change: 19.82%
+2025-07-31 11:24:49,115 - INFO - [NYKAA.NS] Latest interest: 38.00, Baseline (30-day): 41.27, Change: -7.92%
+2025-07-31 11:24:49,115 - INFO - No significant spike for NYKAA.NS.
+2025-07-31 11:24:49,115 - INFO - --- Finished processing NYKAA.NS ---
+
+2025-07-31 11:24:49,116 - INFO - --- Starting processing for: TECHM.NS ---
+2025-07-31 11:24:50,914 - INFO - Successfully fetched Google Trends for keyword: 'Tech Mahindra share price'
+2025-07-31 11:24:50,916 - INFO - Successfully fetched yfinance data for ticker: TECHM.NS
+2025-07-31 13:17:49,579 - INFO - Starting stock trend analysis bot...
+2025-07-31 13:17:49,619 - WARNING - WARNING: PERPLEXITY_API_KEY not found. AI summary will be disabled.
+2025-07-31 13:17:49,678 - INFO - --- Starting processing for: TITAN.NS ---
+2025-07-31 13:17:49,685 - INFO - --- Starting processing for: YESBANK.NS ---
+2025-07-31 13:17:51,543 - WARNING - Rate limit hit for 'Yes Bank share price'. Waiting for 60 seconds.
+2025-07-31 13:17:51,736 - WARNING - Rate limit hit for 'Titan Company share price'. Waiting for 60 seconds.
+2025-07-31 13:17:54,066 - INFO - Successfully fetched yfinance data for ticker: YESBANK.NS
+2025-07-31 13:17:54,079 - INFO - Successfully fetched yfinance data for ticker: TITAN.NS
+2025-07-31 13:20:17,833 - INFO - Successfully fetched Google Trends for keyword: 'TITAN stock'
+2025-07-31 13:20:18,266 - INFO - Successfully fetched Google Trends for keyword: 'YESBANK stock'
+2025-07-31 13:20:27,844 - INFO - [TITAN.NS] Latest interest: 17.00, Baseline (7-day): 16.57, Change: 2.59%
+2025-07-31 13:20:27,844 - INFO - [TITAN.NS] Latest interest: 17.00, Baseline (30-day): 12.40, Change: 37.10%
+2025-07-31 13:20:27,844 - INFO - No significant spike for TITAN.NS.
+2025-07-31 13:20:27,844 - INFO - --- Finished processing TITAN.NS ---
+
+2025-07-31 13:20:27,845 - INFO - --- Starting processing for: ETERNAL.NS ---
+2025-07-31 13:20:28,263 - INFO - Successfully fetched yfinance data for ticker: ETERNAL.NS
+2025-07-31 13:20:28,267 - WARNING - No Google Trends data for YESBANK.NS. Aborting.
+2025-07-31 13:20:28,267 - INFO - --- Starting processing for: TECHM.NS ---
+2025-07-31 13:20:28,552 - INFO - Successfully fetched yfinance data for ticker: TECHM.NS
+2025-07-31 13:20:29,307 - WARNING - Rate limit hit for 'Zomato share price'. Waiting for 60 seconds.
+2025-07-31 13:20:29,722 - WARNING - Rate limit hit for 'Tech Mahindra share price'. Waiting for 60 seconds.
+2025-07-31 13:22:31,146 - INFO - Starting stock trend analysis bot...
+2025-07-31 13:22:31,148 - WARNING - WARNING: PERPLEXITY_API_KEY not found. AI summary will be disabled.
+2025-07-31 13:22:31,161 - INFO - --- Starting processing for: DMART.NS ---
+2025-07-31 13:22:31,177 - INFO - --- Starting processing for: TCS.NS ---
+2025-07-31 13:22:32,555 - INFO - Successfully fetched yfinance data for ticker: TCS.NS
+2025-07-31 13:22:32,593 - INFO - Successfully fetched yfinance data for ticker: DMART.NS
+2025-07-31 13:22:33,062 - WARNING - Rate limit hit for 'TCS share price'. Waiting for 60 seconds.
+2025-07-31 13:22:33,110 - WARNING - Rate limit hit for 'DMart share price'. Waiting for 60 seconds.
+2025-07-31 13:23:44,315 - WARNING - Rate limit hit for 'Avenue Supermarts stock'. Waiting for 60 seconds.
+2025-07-31 13:23:44,316 - WARNING - Rate limit hit for 'Tata Consultancy Services stock'. Waiting for 60 seconds.
+2025-07-31 13:24:54,321 - WARNING - No Google Trends data for DMART.NS. Aborting.
+2025-07-31 13:24:54,321 - WARNING - No Google Trends data for TCS.NS. Aborting.
+2025-07-31 13:24:54,322 - INFO - --- Starting processing for: POWERGRID.NS ---
+2025-07-31 13:24:54,322 - INFO - --- Starting processing for: ADANIPORTS.NS ---
+2025-07-31 13:24:54,739 - INFO - Successfully fetched yfinance data for ticker: ADANIPORTS.NS
+2025-07-31 13:24:54,830 - INFO - Successfully fetched yfinance data for ticker: POWERGRID.NS
+2025-07-31 13:24:55,794 - WARNING - Rate limit hit for 'Adani Ports share price'. Waiting for 60 seconds.
+2025-07-31 13:24:55,871 - WARNING - Rate limit hit for 'Power Grid Corp share price'. Waiting for 60 seconds.
+2025-07-31 13:26:06,993 - INFO - Successfully fetched Google Trends for keyword: 'ADANIPORTS stock'
+2025-07-31 13:26:07,010 - INFO - Successfully fetched Google Trends for keyword: 'POWERGRID stock'
+2025-07-31 13:26:17,005 - INFO - No significant spike for ADANIPORTS.NS.
+2025-07-31 13:26:17,005 - INFO - --- Finished processing ADANIPORTS.NS ---
+
+2025-07-31 13:26:17,006 - INFO - --- Starting processing for: ASIANPAINT.NS ---
+2025-07-31 13:26:17,020 - INFO - [POWERGRID.NS] Latest interest: 9.00, Baseline (7-day): 3.00, Change: 200.00%
+2025-07-31 13:26:17,020 - INFO - Spike detected for POWERGRID.NS on 7-day baseline! Increase: 200.00%
+2025-07-31 13:26:17,321 - INFO - Successfully fetched yfinance data for ticker: ASIANPAINT.NS
+2025-07-31 13:26:18,436 - INFO - No news articles found for '"Power Grid Corp share price" India' in the last 24 hours.
+2025-07-31 13:26:18,746 - WARNING - Rate limit hit for 'Asian Paints share price'. Waiting for 60 seconds.
+2025-07-31 13:26:18,983 - INFO - Plot saved to plots\POWERGRID.NS_trend.png
+2025-07-31 13:26:22,442 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-31 13:26:22,444 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-31 13:26:22,447 - INFO - --- Finished processing POWERGRID.NS ---
+
+2025-07-31 13:26:22,448 - INFO - --- Starting processing for: JSWSTEEL.NS ---
+2025-07-31 13:26:23,007 - INFO - Successfully fetched yfinance data for ticker: JSWSTEEL.NS
+2025-07-31 13:26:23,858 - WARNING - Rate limit hit for 'JSW Steel share price'. Waiting for 60 seconds.
+2025-07-31 13:27:30,251 - INFO - Successfully fetched Google Trends for keyword: 'ASIANPAINT stock'
+2025-07-31 13:27:35,338 - INFO - Successfully fetched Google Trends for keyword: 'JSWSTEEL stock'
+2025-07-31 13:27:40,262 - INFO - [ASIANPAINT.NS] Latest interest: 0.00, Baseline (30-day): 3.33, Change: -100.00%
+2025-07-31 13:27:40,262 - INFO - No significant spike for ASIANPAINT.NS.
+2025-07-31 13:27:40,263 - INFO - --- Finished processing ASIANPAINT.NS ---
+
+2025-07-31 13:27:40,263 - INFO - --- Starting processing for: HDFCLIFE.NS ---
+2025-07-31 13:27:40,478 - INFO - Successfully fetched yfinance data for ticker: HDFCLIFE.NS
+2025-07-31 13:27:41,589 - WARNING - Rate limit hit for 'HDFC Life share price'. Waiting for 60 seconds.
+2025-07-31 13:27:45,340 - WARNING - No Google Trends data for JSWSTEEL.NS. Aborting.
+2025-07-31 13:27:45,340 - INFO - --- Starting processing for: SBIN.NS ---
+2025-07-31 13:27:45,697 - INFO - Successfully fetched yfinance data for ticker: SBIN.NS
+2025-07-31 13:27:46,926 - WARNING - Rate limit hit for 'SBI share price'. Waiting for 60 seconds.
+2025-07-31 13:28:52,960 - INFO - Successfully fetched Google Trends for keyword: 'HDFCLIFE stock'
+2025-07-31 13:28:58,203 - INFO - Successfully fetched Google Trends for keyword: 'State Bank of India stock'
+2025-07-31 13:29:02,963 - WARNING - No Google Trends data for HDFCLIFE.NS. Aborting.
+2025-07-31 13:29:02,964 - INFO - --- Starting processing for: ITC.NS ---
+2025-07-31 13:29:03,312 - INFO - Successfully fetched yfinance data for ticker: ITC.NS
+2025-07-31 13:29:04,642 - WARNING - Rate limit hit for 'ITC share price'. Waiting for 60 seconds.
+2025-07-31 13:29:08,214 - INFO - [SBIN.NS] Latest interest: 39.00, Baseline (7-day): 46.14, Change: -15.48%
+2025-07-31 13:29:08,214 - INFO - [SBIN.NS] Latest interest: 39.00, Baseline (30-day): 23.23, Change: 67.86%
+2025-07-31 13:29:08,215 - INFO - Spike detected for SBIN.NS on 30-day baseline! Increase: 67.86%
+2025-07-31 13:29:09,337 - INFO - No news articles found for '"SBI share price" India' in the last 24 hours.
+2025-07-31 13:29:09,821 - INFO - Plot saved to plots\SBIN.NS_trend.png
+2025-07-31 13:29:13,036 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-31 13:29:13,038 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-31 13:29:13,040 - INFO - --- Finished processing SBIN.NS ---
+
+2025-07-31 13:29:13,041 - INFO - --- Starting processing for: ADANIENT.NS ---
+2025-07-31 13:29:13,252 - INFO - Successfully fetched yfinance data for ticker: ADANIENT.NS
+2025-07-31 13:29:14,557 - WARNING - Rate limit hit for 'Adani Enterprises share price'. Waiting for 60 seconds.
+2025-07-31 13:30:15,797 - WARNING - Rate limit hit for 'ITC stock'. Waiting for 60 seconds.
+2025-07-31 13:30:26,043 - INFO - Successfully fetched Google Trends for keyword: 'ADANIENT stock'
+2025-07-31 13:30:36,046 - WARNING - No Google Trends data for ADANIENT.NS. Aborting.
+2025-07-31 13:30:36,047 - INFO - --- Starting processing for: WIPRO.NS ---
+2025-07-31 13:30:36,260 - INFO - Successfully fetched yfinance data for ticker: WIPRO.NS
+2025-07-31 13:30:37,712 - WARNING - Rate limit hit for 'Wipro share price'. Waiting for 60 seconds.
+2025-07-31 13:31:25,800 - WARNING - No Google Trends data for ITC.NS. Aborting.
+2025-07-31 13:31:25,801 - INFO - --- Starting processing for: ETERNAL.NS ---
+2025-07-31 13:31:26,144 - INFO - Successfully fetched yfinance data for ticker: ETERNAL.NS
+2025-07-31 13:31:27,482 - WARNING - Rate limit hit for 'Zomato share price'. Waiting for 60 seconds.
+2025-07-31 13:31:49,010 - INFO - Successfully fetched Google Trends for keyword: 'WIPRO stock'
+2025-07-31 13:31:59,020 - INFO - [WIPRO.NS] Latest interest: 41.00, Baseline (7-day): 38.57, Change: 6.30%
+2025-07-31 13:31:59,021 - INFO - [WIPRO.NS] Latest interest: 41.00, Baseline (30-day): 21.63, Change: 89.52%
+2025-07-31 13:31:59,022 - INFO - Spike detected for WIPRO.NS on 30-day baseline! Increase: 89.52%
+2025-07-31 13:32:00,151 - INFO - No news articles found for '"Wipro share price" India' in the last 24 hours.
+2025-07-31 13:32:00,581 - INFO - Plot saved to plots\WIPRO.NS_trend.png
+2025-07-31 13:32:04,141 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-07-31 13:32:04,143 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-07-31 13:32:04,146 - INFO - --- Finished processing WIPRO.NS ---
+
+2025-07-31 13:32:04,146 - INFO - --- Starting processing for: PNB.NS ---
+2025-07-31 13:32:04,366 - INFO - Successfully fetched yfinance data for ticker: PNB.NS
+2025-07-31 13:32:05,888 - WARNING - Rate limit hit for 'PNB share price'. Waiting for 60 seconds.
+2025-08-07 11:55:01,455 - INFO - Starting stock trend analysis bot...
+2025-08-07 11:55:01,502 - WARNING - WARNING: PERPLEXITY_API_KEY not found. AI summary will be disabled.
+2025-08-07 11:55:01,562 - INFO - --- Starting processing for: SBIN.NS ---
+2025-08-07 11:55:01,568 - INFO - --- Starting processing for: DRREDDY.NS ---
+2025-08-07 11:55:03,653 - INFO - Successfully fetched Google Trends for keyword: 'SBI share price'
+2025-08-07 11:55:03,661 - INFO - Successfully fetched Google Trends for keyword: 'Dr Reddy's Laboratories share price'
+2025-08-07 11:55:06,384 - INFO - Successfully fetched yfinance data for ticker: DRREDDY.NS
+2025-08-07 11:55:06,665 - INFO - Successfully fetched yfinance data for ticker: SBIN.NS
+2025-08-07 11:55:14,802 - INFO - Successfully fetched Google Trends for keyword: 'State Bank of India stock'
+2025-08-07 11:55:15,127 - INFO - Successfully fetched Google Trends for keyword: 'DRREDDY stock'
+2025-08-07 11:55:24,829 - INFO - [SBIN.NS] Latest interest: 34.00, Baseline (7-day): 24.71, Change: 37.57%
+2025-08-07 11:55:24,830 - INFO - Spike detected for SBIN.NS on 7-day baseline! Increase: 37.57%
+2025-08-07 11:55:25,137 - INFO - [DRREDDY.NS] Latest interest: 59.00, Baseline (7-day): 23.71, Change: 148.80%
+2025-08-07 11:55:25,137 - INFO - Spike detected for DRREDDY.NS on 7-day baseline! Increase: 148.80%
+2025-08-07 11:55:25,624 - INFO - No news articles found for '"Dr Reddy's Laboratories share price" India' in the last 24 hours.
+2025-08-07 11:55:25,624 - INFO - No news articles found for '"SBI share price" India' in the last 24 hours.
+2025-08-07 11:55:26,426 - INFO - Plot saved to plots\DRREDDY.NS_trend.png
+2025-08-07 11:55:26,504 - INFO - Plot saved to plots\SBIN.NS_trend.png
+2025-08-07 11:55:30,884 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-08-07 11:55:30,886 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-08-07 11:55:30,887 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-08-07 11:55:30,889 - INFO - --- Finished processing SBIN.NS ---
+
+2025-08-07 11:55:30,890 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-08-07 11:55:30,892 - INFO - --- Finished processing DRREDDY.NS ---
+
+2025-08-07 11:55:30,893 - INFO - --- Starting processing for: HINDALCO.NS ---
+2025-08-07 11:55:30,893 - INFO - --- Starting processing for: BANKBARODA.NS ---
+2025-08-07 11:55:31,093 - INFO - Successfully fetched yfinance data for ticker: BANKBARODA.NS
+2025-08-07 11:55:31,292 - INFO - Successfully fetched yfinance data for ticker: HINDALCO.NS
+2025-08-07 11:55:32,757 - INFO - Successfully fetched Google Trends for keyword: 'Hindalco Industries share price'
+2025-08-07 11:55:32,760 - INFO - Successfully fetched Google Trends for keyword: 'Bank of Baroda share price'
+2025-08-07 11:55:44,083 - INFO - Successfully fetched Google Trends for keyword: 'HINDALCO stock'
+2025-08-07 11:55:44,263 - INFO - Successfully fetched Google Trends for keyword: 'BANKBARODA stock'
+2025-08-07 11:55:54,097 - INFO - [HINDALCO.NS] Latest interest: 20.00, Baseline (7-day): 19.71, Change: 1.45%
+2025-08-07 11:55:54,098 - INFO - [HINDALCO.NS] Latest interest: 20.00, Baseline (30-day): 11.35, Change: 76.21%
+2025-08-07 11:55:54,098 - INFO - Spike detected for HINDALCO.NS on 30-day baseline! Increase: 76.21%
+2025-08-07 11:55:54,273 - INFO - [BANKBARODA.NS] Latest interest: 39.00, Baseline (7-day): 32.71, Change: 19.21%
+2025-08-07 11:55:54,273 - INFO - [BANKBARODA.NS] Latest interest: 39.00, Baseline (30-day): 40.80, Change: -4.41%
+2025-08-07 11:55:54,274 - INFO - No significant spike for BANKBARODA.NS.
+2025-08-07 11:55:54,274 - INFO - --- Finished processing BANKBARODA.NS ---
+
+2025-08-07 11:55:54,275 - INFO - --- Starting processing for: INFY.NS ---
+2025-08-07 11:55:54,432 - INFO - No news articles found for '"Hindalco Industries share price" India' in the last 24 hours.
+2025-08-07 11:55:54,817 - INFO - Successfully fetched yfinance data for ticker: INFY.NS
+2025-08-07 11:55:54,874 - INFO - Plot saved to plots\HINDALCO.NS_trend.png
+2025-08-07 11:55:56,156 - INFO - Successfully fetched Google Trends for keyword: 'Infosys share price'
+2025-08-07 11:55:58,291 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-08-07 11:55:58,293 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-08-07 11:55:58,295 - INFO - --- Finished processing HINDALCO.NS ---
+
+2025-08-07 11:55:58,297 - INFO - --- Starting processing for: COALINDIA.NS ---
+2025-08-07 11:55:58,489 - INFO - Successfully fetched yfinance data for ticker: COALINDIA.NS
+2025-08-07 11:56:00,467 - INFO - Successfully fetched Google Trends for keyword: 'Coal India share price'
+2025-08-07 11:56:07,333 - INFO - Successfully fetched Google Trends for keyword: 'INFY stock'
+2025-08-07 11:56:12,027 - INFO - Successfully fetched Google Trends for keyword: 'COALINDIA stock'
+2025-08-07 11:56:17,342 - INFO - [INFY.NS] Latest interest: 62.50, Baseline (7-day): 45.00, Change: 38.89%
+2025-08-07 11:56:17,342 - INFO - Spike detected for INFY.NS on 7-day baseline! Increase: 38.89%
+2025-08-07 11:56:17,748 - INFO - No news articles found for '"Infosys share price" India' in the last 24 hours.
+2025-08-07 11:56:18,175 - INFO - Plot saved to plots\INFY.NS_trend.png
+2025-08-07 11:56:21,122 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-08-07 11:56:21,124 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-08-07 11:56:21,126 - INFO - --- Finished processing INFY.NS ---
+
+2025-08-07 11:56:21,127 - INFO - --- Starting processing for: NTPC.NS ---
+2025-08-07 11:56:21,298 - INFO - Successfully fetched yfinance data for ticker: NTPC.NS
+2025-08-07 11:56:22,039 - INFO - [COALINDIA.NS] Latest interest: 31.50, Baseline (7-day): 24.93, Change: 26.36%
+2025-08-07 11:56:22,040 - INFO - [COALINDIA.NS] Latest interest: 31.50, Baseline (30-day): 24.55, Change: 28.31%
+2025-08-07 11:56:22,040 - INFO - No significant spike for COALINDIA.NS.
+2025-08-07 11:56:22,041 - INFO - --- Finished processing COALINDIA.NS ---
+
+2025-08-07 11:56:22,041 - INFO - --- Starting processing for: TATASTEEL.NS ---
+2025-08-07 11:56:22,295 - INFO - Successfully fetched yfinance data for ticker: TATASTEEL.NS
+2025-08-07 11:56:23,291 - INFO - Successfully fetched Google Trends for keyword: 'NTPC share price'
+2025-08-07 11:56:24,143 - INFO - Successfully fetched Google Trends for keyword: 'Tata Steel share price'
+2025-08-07 11:56:34,869 - INFO - Successfully fetched Google Trends for keyword: 'NTPC stock'
+2025-08-07 11:56:35,793 - INFO - Successfully fetched Google Trends for keyword: 'TATASTEEL stock'
+2025-08-07 11:56:44,879 - INFO - [NTPC.NS] Latest interest: 27.00, Baseline (7-day): 24.29, Change: 11.18%
+2025-08-07 11:56:44,880 - INFO - [NTPC.NS] Latest interest: 27.00, Baseline (30-day): 26.05, Change: 3.65%
+2025-08-07 11:56:44,880 - INFO - No significant spike for NTPC.NS.
+2025-08-07 11:56:44,881 - INFO - --- Finished processing NTPC.NS ---
+
+2025-08-07 11:56:44,881 - INFO - --- Starting processing for: BPCL.NS ---
+2025-08-07 11:56:45,061 - INFO - Successfully fetched yfinance data for ticker: BPCL.NS
+2025-08-07 11:56:45,804 - INFO - [TATASTEEL.NS] Latest interest: 24.50, Baseline (7-day): 28.07, Change: -12.72%
+2025-08-07 11:56:45,805 - INFO - [TATASTEEL.NS] Latest interest: 24.50, Baseline (30-day): 22.70, Change: 7.93%
+2025-08-07 11:56:45,805 - INFO - No significant spike for TATASTEEL.NS.
+2025-08-07 11:56:45,805 - INFO - --- Finished processing TATASTEEL.NS ---
+
+2025-08-07 11:56:45,806 - INFO - --- Starting processing for: ADANIPORTS.NS ---
+2025-08-07 11:56:46,022 - INFO - Successfully fetched yfinance data for ticker: ADANIPORTS.NS
+2025-08-07 11:56:46,993 - INFO - Successfully fetched Google Trends for keyword: 'BPCL share price'
+2025-08-07 11:56:47,712 - INFO - Successfully fetched Google Trends for keyword: 'Adani Ports share price'
+2025-08-07 11:56:58,420 - INFO - Successfully fetched Google Trends for keyword: 'Bharat Petroleum stock'
+2025-08-07 11:56:59,215 - INFO - Successfully fetched Google Trends for keyword: 'ADANIPORTS stock'
+2025-08-07 11:57:08,430 - INFO - [BPCL.NS] Latest interest: 17.50, Baseline (7-day): 27.64, Change: -36.69%
+2025-08-07 11:57:08,432 - INFO - [BPCL.NS] Latest interest: 17.50, Baseline (30-day): 22.77, Change: -23.13%
+2025-08-07 11:57:08,432 - INFO - No significant spike for BPCL.NS.
+2025-08-07 11:57:08,432 - INFO - --- Finished processing BPCL.NS ---
+
+2025-08-07 11:57:08,433 - INFO - --- Starting processing for: HINDUNILVR.NS ---
+2025-08-07 11:57:08,611 - INFO - Successfully fetched yfinance data for ticker: HINDUNILVR.NS
+2025-08-07 11:57:09,224 - INFO - [ADANIPORTS.NS] Latest interest: 55.00, Baseline (7-day): 27.00, Change: 103.70%
+2025-08-07 11:57:09,225 - INFO - Spike detected for ADANIPORTS.NS on 7-day baseline! Increase: 103.70%
+2025-08-07 11:57:10,277 - INFO - No news articles found for '"Adani Ports share price" India' in the last 24 hours.
+2025-08-07 11:57:10,543 - INFO - Successfully fetched Google Trends for keyword: 'Hindustan Unilever stock'
+2025-08-07 11:57:10,712 - INFO - Plot saved to plots\ADANIPORTS.NS_trend.png
+2025-08-07 11:57:13,653 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-08-07 11:57:13,655 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-08-07 11:57:13,657 - INFO - --- Finished processing ADANIPORTS.NS ---
+
+2025-08-07 11:57:13,657 - INFO - --- Starting processing for: BHARTIARTL.NS ---
+2025-08-07 11:57:13,840 - INFO - Successfully fetched yfinance data for ticker: BHARTIARTL.NS
+2025-08-07 11:57:15,732 - INFO - Successfully fetched Google Trends for keyword: 'Bharti Airtel share price'
+2025-08-07 11:57:22,073 - INFO - Successfully fetched Google Trends for keyword: 'HUL share price'
+2025-08-07 11:57:27,236 - INFO - Successfully fetched Google Trends for keyword: 'Airtel stock'
+2025-08-07 11:57:32,086 - INFO - [HINDUNILVR.NS] Latest interest: 20.00, Baseline (7-day): 23.64, Change: -15.41%
+2025-08-07 11:57:32,088 - INFO - [HINDUNILVR.NS] Latest interest: 20.00, Baseline (30-day): 20.88, Change: -4.23%
+2025-08-07 11:57:32,088 - INFO - No significant spike for HINDUNILVR.NS.
+2025-08-07 11:57:32,089 - INFO - --- Finished processing HINDUNILVR.NS ---
+
+2025-08-07 11:57:32,089 - INFO - --- Starting processing for: ASIANPAINT.NS ---
+2025-08-07 11:57:32,313 - INFO - Successfully fetched yfinance data for ticker: ASIANPAINT.NS
+2025-08-07 11:57:34,258 - INFO - Successfully fetched Google Trends for keyword: 'Asian Paints share price'
+2025-08-07 11:57:37,245 - INFO - [BHARTIARTL.NS] Latest interest: 48.50, Baseline (7-day): 28.07, Change: 72.77%
+2025-08-07 11:57:37,246 - INFO - Spike detected for BHARTIARTL.NS on 7-day baseline! Increase: 72.77%
+2025-08-07 11:57:37,616 - INFO - No news articles found for '"Bharti Airtel share price" India' in the last 24 hours.
+2025-08-07 11:57:38,012 - INFO - Plot saved to plots\BHARTIARTL.NS_trend.png
+2025-08-07 11:57:40,789 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-08-07 11:57:40,790 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-08-07 11:57:40,792 - INFO - --- Finished processing BHARTIARTL.NS ---
+
+2025-08-07 11:57:40,793 - INFO - --- Starting processing for: ADANIENT.NS ---
+2025-08-07 11:57:41,052 - INFO - Successfully fetched yfinance data for ticker: ADANIENT.NS
+2025-08-07 11:57:43,168 - INFO - Successfully fetched Google Trends for keyword: 'Adani Enterprises share price'
+2025-08-07 11:57:45,649 - INFO - Successfully fetched Google Trends for keyword: 'ASIANPAINT stock'
+2025-08-10 20:19:44,017 - INFO - Starting stock trend analysis bot...
+2025-08-10 20:19:44,061 - WARNING - WARNING: PERPLEXITY_API_KEY not found. AI summary will be disabled.
+2025-08-10 20:19:44,120 - INFO - --- Starting processing for: BAJFINANCE.NS ---
+2025-08-10 20:19:44,262 - INFO - --- Starting processing for: ULTRACEMCO.NS ---
+2025-08-10 20:19:45,364 - WARNING - Rate limit hit for 'Bajaj Finance share price'. Waiting for 60 seconds.
+2025-08-10 20:19:45,515 - WARNING - Rate limit hit for 'UltraTech Cement share price'. Waiting for 60 seconds.
+2025-08-10 20:19:48,568 - INFO - Successfully fetched yfinance data for ticker: ULTRACEMCO.NS
+2025-08-10 20:19:48,569 - INFO - Successfully fetched yfinance data for ticker: BAJFINANCE.NS
+2025-08-10 20:20:56,526 - INFO - Successfully fetched Google Trends for keyword: 'ULTRACEMCO stock'
+2025-08-10 20:20:56,738 - INFO - Successfully fetched Google Trends for keyword: 'BAJFINANCE stock'
+2025-08-10 20:21:06,556 - INFO - No significant spike for ULTRACEMCO.NS.
+2025-08-10 20:21:06,557 - INFO - --- Finished processing ULTRACEMCO.NS ---
+
+2025-08-10 20:21:06,557 - INFO - --- Starting processing for: SAIL.NS ---
+2025-08-10 20:21:06,728 - INFO - Successfully fetched yfinance data for ticker: SAIL.NS
+2025-08-10 20:21:06,747 - INFO - No significant spike for BAJFINANCE.NS.
+2025-08-10 20:21:06,747 - INFO - --- Finished processing BAJFINANCE.NS ---
+
+2025-08-10 20:21:06,748 - INFO - --- Starting processing for: ADANIPORTS.NS ---
+2025-08-10 20:21:06,901 - INFO - Successfully fetched yfinance data for ticker: ADANIPORTS.NS
+2025-08-10 20:21:08,297 - WARNING - Rate limit hit for 'Adani Ports share price'. Waiting for 60 seconds.
+2025-08-10 20:21:08,503 - WARNING - Rate limit hit for 'SAIL share price'. Waiting for 60 seconds.
+2025-08-10 20:22:19,674 - INFO - Successfully fetched Google Trends for keyword: 'ADANIPORTS stock'
+2025-08-10 20:22:19,810 - INFO - Successfully fetched Google Trends for keyword: 'Steel Authority of India stock'
+2025-08-10 20:22:29,676 - WARNING - No Google Trends data for ADANIPORTS.NS. Aborting.
+2025-08-10 20:22:29,677 - INFO - --- Starting processing for: BHARTIARTL.NS ---
+2025-08-10 20:22:29,821 - INFO - Spike detected for SAIL.NS on 7-day baseline! Increase: 1000.00%
+2025-08-10 20:22:29,839 - INFO - Successfully fetched yfinance data for ticker: BHARTIARTL.NS
+2025-08-10 20:22:30,916 - INFO - No news articles found for '"SAIL share price" India' in the last 24 hours.
+2025-08-10 20:22:31,038 - WARNING - Rate limit hit for 'Bharti Airtel share price'. Waiting for 60 seconds.
+2025-08-10 20:22:31,459 - INFO - Plot saved to plots\SAIL.NS_trend.png
+2025-08-10 20:22:35,033 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-08-10 20:22:35,034 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-08-10 20:22:35,037 - INFO - --- Finished processing SAIL.NS ---
+
+2025-08-10 20:22:35,037 - INFO - --- Starting processing for: HCLTECH.NS ---
+2025-08-10 20:22:35,427 - INFO - Successfully fetched yfinance data for ticker: HCLTECH.NS
+2025-08-10 20:22:35,758 - WARNING - Rate limit hit for 'HCL Tech share price'. Waiting for 60 seconds.
+2025-08-10 20:23:42,643 - INFO - Successfully fetched Google Trends for keyword: 'Airtel stock'
+2025-08-10 20:23:47,347 - INFO - Successfully fetched Google Trends for keyword: 'HCLTECH stock'
+2025-08-10 20:23:52,652 - INFO - [BHARTIARTL.NS] Latest interest: 28.00, Baseline (7-day): 27.57, Change: 1.55%
+2025-08-10 20:23:52,653 - INFO - [BHARTIARTL.NS] Latest interest: 28.00, Baseline (30-day): 17.43, Change: 60.61%
+2025-08-10 20:23:52,654 - INFO - Spike detected for BHARTIARTL.NS on 30-day baseline! Increase: 60.61%
+2025-08-10 20:23:53,065 - INFO - No news articles found for '"Bharti Airtel share price" India' in the last 24 hours.
+2025-08-10 20:23:53,452 - INFO - Plot saved to plots\BHARTIARTL.NS_trend.png
+2025-08-10 20:23:57,159 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-08-10 20:23:57,162 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-08-10 20:23:57,166 - INFO - --- Finished processing BHARTIARTL.NS ---
+
+2025-08-10 20:23:57,166 - INFO - --- Starting processing for: TITAN.NS ---
+2025-08-10 20:23:57,346 - INFO - Successfully fetched yfinance data for ticker: TITAN.NS
+2025-08-10 20:23:57,357 - INFO - [HCLTECH.NS] Latest interest: 0.00, Baseline (7-day): 0.86, Change: -100.00%
+2025-08-10 20:23:57,358 - INFO - [HCLTECH.NS] Latest interest: 0.00, Baseline (30-day): 3.90, Change: -100.00%
+2025-08-10 20:23:57,358 - INFO - No significant spike for HCLTECH.NS.
+2025-08-10 20:23:57,359 - INFO - --- Finished processing HCLTECH.NS ---
+
+2025-08-10 20:23:57,359 - INFO - --- Starting processing for: PNB.NS ---
+2025-08-10 20:23:57,521 - INFO - Successfully fetched yfinance data for ticker: PNB.NS
+2025-08-10 20:23:58,550 - INFO - Successfully fetched Google Trends for keyword: 'PNB share price'
+2025-08-10 20:23:59,225 - INFO - Successfully fetched Google Trends for keyword: 'Titan Company share price'
+2025-08-10 20:24:09,948 - INFO - Successfully fetched Google Trends for keyword: 'Punjab National Bank stock'
+2025-08-10 20:24:10,492 - INFO - Successfully fetched Google Trends for keyword: 'TITAN stock'
+2025-08-10 20:31:52,369 - INFO - Starting stock trend analysis bot...
+2025-08-10 20:31:52,372 - WARNING - WARNING: PERPLEXITY_API_KEY not found. AI summary will be disabled.
+2025-08-10 20:31:52,416 - INFO - --- Starting processing for: HINDALCO.NS ---
+2025-08-10 20:31:52,447 - INFO - --- Starting processing for: TATAPOWER.NS ---
+2025-08-10 20:31:53,380 - INFO - Successfully fetched yfinance data for ticker: HINDALCO.NS
+2025-08-10 20:31:53,391 - INFO - Successfully fetched yfinance data for ticker: TATAPOWER.NS
+2025-08-10 20:31:54,277 - INFO - Successfully fetched Google Trends for keyword: 'Tata Power share price'
+2025-08-10 20:31:54,283 - INFO - Successfully fetched Google Trends for keyword: 'Hindalco Industries share price'
+2025-08-10 20:32:05,276 - INFO - Successfully fetched Google Trends for keyword: 'TATAPOWER stock'
+2025-08-10 20:32:05,294 - INFO - Successfully fetched Google Trends for keyword: 'HINDALCO stock'
+2025-08-10 20:32:15,288 - INFO - [TATAPOWER.NS] Latest interest: 64.50, Baseline (7-day): 44.71, Change: 44.25%
+2025-08-10 20:32:15,288 - INFO - Spike detected for TATAPOWER.NS on 7-day baseline! Increase: 44.25%
+2025-08-10 20:32:15,303 - INFO - [HINDALCO.NS] Latest interest: 19.00, Baseline (7-day): 14.86, Change: 27.88%
+2025-08-10 20:32:15,304 - INFO - [HINDALCO.NS] Latest interest: 19.00, Baseline (30-day): 7.20, Change: 163.89%
+2025-08-10 20:32:15,304 - INFO - Spike detected for HINDALCO.NS on 30-day baseline! Increase: 163.89%
+2025-08-10 20:32:15,896 - INFO - No news articles found for '"Hindalco Industries share price" India' in the last 24 hours.
+2025-08-10 20:32:16,334 - INFO - Plot saved to plots\HINDALCO.NS_trend.png
+2025-08-10 20:32:16,471 - INFO - No news articles found for '"Tata Power share price" India' in the last 24 hours.
+2025-08-10 20:32:17,874 - INFO - Plot saved to plots\TATAPOWER.NS_trend.png
+2025-08-10 20:32:20,773 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-08-10 20:32:20,775 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-08-10 20:32:20,778 - INFO - --- Finished processing HINDALCO.NS ---
+
+2025-08-10 20:32:20,779 - INFO - --- Starting processing for: TECHM.NS ---
+2025-08-10 20:32:21,123 - INFO - Successfully fetched yfinance data for ticker: TECHM.NS
+2025-08-10 20:32:21,389 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-08-10 20:32:21,394 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-08-10 20:32:21,396 - INFO - --- Finished processing TATAPOWER.NS ---
+
+2025-08-10 20:32:21,397 - INFO - --- Starting processing for: ADANIENT.NS ---
+2025-08-10 20:32:21,767 - INFO - Successfully fetched yfinance data for ticker: ADANIENT.NS
+2025-08-10 20:32:22,665 - INFO - Successfully fetched Google Trends for keyword: 'Tech Mahindra share price'
+2025-08-10 20:32:23,455 - INFO - Successfully fetched Google Trends for keyword: 'Adani Enterprises share price'
+2025-08-10 20:32:34,109 - INFO - Successfully fetched Google Trends for keyword: 'TECHM stock'
+2025-08-10 20:32:34,924 - INFO - Successfully fetched Google Trends for keyword: 'ADANIENT stock'
+2025-08-10 20:32:44,118 - INFO - [TECHM.NS] Latest interest: 23.00, Baseline (7-day): 21.71, Change: 5.92%
+2025-08-10 20:32:44,119 - INFO - [TECHM.NS] Latest interest: 23.00, Baseline (30-day): 20.77, Change: 10.75%
+2025-08-10 20:32:44,119 - INFO - No significant spike for TECHM.NS.
+2025-08-10 20:32:44,119 - INFO - --- Finished processing TECHM.NS ---
+
+2025-08-10 20:32:44,120 - INFO - --- Starting processing for: DRREDDY.NS ---
+2025-08-10 20:32:44,312 - INFO - Successfully fetched yfinance data for ticker: DRREDDY.NS
+2025-08-10 20:32:44,933 - INFO - [ADANIENT.NS] Latest interest: 32.00, Baseline (7-day): 20.36, Change: 57.19%
+2025-08-10 20:32:44,934 - INFO - Spike detected for ADANIENT.NS on 7-day baseline! Increase: 57.19%
+2025-08-10 20:32:45,656 - INFO - No news articles found for '"Adani Enterprises share price" India' in the last 24 hours.
+2025-08-10 20:32:45,877 - INFO - Successfully fetched Google Trends for keyword: 'Dr Reddy's Laboratories share price'
+2025-08-10 20:32:46,113 - INFO - Plot saved to plots\ADANIENT.NS_trend.png
+2025-08-10 20:32:50,161 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-08-10 20:32:50,163 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-08-10 20:32:50,166 - INFO - --- Finished processing ADANIENT.NS ---
+
+2025-08-10 20:32:50,166 - INFO - --- Starting processing for: HCLTECH.NS ---
+2025-08-10 20:32:50,353 - INFO - Successfully fetched yfinance data for ticker: HCLTECH.NS
+2025-08-10 20:32:52,134 - INFO - Successfully fetched Google Trends for keyword: 'HCL Tech share price'
+2025-08-10 20:32:57,101 - INFO - Successfully fetched Google Trends for keyword: 'DRREDDY stock'
+2025-08-10 20:33:03,598 - INFO - Successfully fetched Google Trends for keyword: 'HCLTECH stock'
+2025-08-10 20:33:07,111 - INFO - [DRREDDY.NS] Latest interest: 0.00, Baseline (7-day): 1.21, Change: -100.00%
+2025-08-10 20:33:07,112 - INFO - [DRREDDY.NS] Latest interest: 0.00, Baseline (30-day): 0.50, Change: -100.00%
+2025-08-10 20:33:07,112 - INFO - No significant spike for DRREDDY.NS.
+2025-08-10 20:33:07,112 - INFO - --- Finished processing DRREDDY.NS ---
+
+2025-08-10 20:33:07,113 - INFO - --- Starting processing for: INFY.NS ---
+2025-08-10 20:33:07,382 - INFO - Successfully fetched yfinance data for ticker: INFY.NS
+2025-08-10 20:33:08,923 - INFO - Successfully fetched Google Trends for keyword: 'Infosys share price'
+2025-08-10 20:33:13,609 - INFO - [HCLTECH.NS] Latest interest: 15.00, Baseline (7-day): 11.79, Change: 27.27%
+2025-08-10 20:33:13,610 - INFO - [HCLTECH.NS] Latest interest: 15.00, Baseline (30-day): 16.68, Change: -10.09%
+2025-08-10 20:33:13,610 - INFO - No significant spike for HCLTECH.NS.
+2025-08-10 20:33:13,610 - INFO - --- Finished processing HCLTECH.NS ---
+
+2025-08-10 20:33:13,610 - INFO - --- Starting processing for: NYKAA.NS ---
+2025-08-10 20:33:13,749 - INFO - Successfully fetched yfinance data for ticker: NYKAA.NS
+2025-08-10 20:33:15,679 - INFO - Successfully fetched Google Trends for keyword: 'Nykaa share price'
+2025-09-02 18:50:21,234 - INFO - Starting stock trend analysis bot...
+2025-09-02 18:50:21,273 - WARNING - WARNING: PERPLEXITY_API_KEY not found. AI summary will be disabled.
+2025-09-02 18:50:21,288 - INFO - --- Starting processing for: NYKAA.NS ---
+2025-09-02 18:50:21,304 - INFO - --- Starting processing for: NTPC.NS ---
+2025-09-02 18:50:24,888 - WARNING - Rate limit hit for 'NTPC share price'. Waiting for 60 seconds.
+2025-09-02 18:50:24,900 - WARNING - Rate limit hit for 'Nykaa share price'. Waiting for 60 seconds.
+2025-09-02 18:50:26,676 - INFO - Successfully fetched yfinance data for ticker: NYKAA.NS
+2025-09-02 18:50:26,677 - INFO - Successfully fetched yfinance data for ticker: NTPC.NS
+2025-11-12 11:46:32,759 - INFO - Starting stock trend analysis bot...
+2025-11-12 11:46:32,808 - WARNING - WARNING: PERPLEXITY_API_KEY not found. AI summary will be disabled.
+2025-11-12 11:46:32,853 - INFO - --- Starting processing for: TITAN.NS ---
+2025-11-12 11:46:32,884 - INFO - --- Starting processing for: PAYTM.NS ---
+2025-11-12 11:46:34,733 - WARNING - Rate limit hit for 'Titan Company share price'. Waiting for 60 seconds.
+2025-11-12 11:46:35,552 - WARNING - Rate limit hit for 'Paytm share price'. Waiting for 60 seconds.
+2025-11-12 11:46:39,172 - INFO - Successfully fetched yfinance data for ticker: TITAN.NS
+2025-11-12 11:46:39,172 - INFO - Successfully fetched yfinance data for ticker: PAYTM.NS
+2025-11-12 11:47:46,725 - INFO - Successfully fetched Google Trends for keyword: 'TITAN stock'
+2025-11-12 11:47:48,056 - WARNING - Rate limit hit for 'One97 Communications stock'. Waiting for 60 seconds.
+2025-11-12 11:47:56,756 - INFO - [TITAN.NS] Latest interest: 55.00, Baseline (7-day): 46.43, Change: 18.46%
+2025-11-12 11:47:56,756 - INFO - [TITAN.NS] Latest interest: 55.00, Baseline (30-day): 19.63, Change: 180.14%
+2025-11-12 11:47:56,756 - INFO - Spike detected for TITAN.NS on 30-day baseline! Increase: 180.14%
+2025-11-12 11:47:57,472 - INFO - No news articles found for '"Titan Company share price" India' in the last 24 hours.
+2025-11-12 11:47:58,107 - INFO - Plot saved to plots\TITAN.NS_trend.png
+2025-11-12 11:48:04,535 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-11-12 11:48:04,537 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-11-12 11:48:04,539 - INFO - --- Finished processing TITAN.NS ---
+
+2025-11-12 11:48:04,540 - INFO - --- Starting processing for: GRASIM.NS ---
+2025-11-12 11:48:04,825 - INFO - Successfully fetched yfinance data for ticker: GRASIM.NS
+2025-11-12 11:48:06,925 - INFO - Successfully fetched Google Trends for keyword: 'Grasim Industries share price'
+2025-11-12 11:48:18,286 - WARNING - Rate limit hit for 'GRASIM stock'. Waiting for 60 seconds.
+2025-11-12 11:48:58,059 - WARNING - No Google Trends data for PAYTM.NS. Aborting.
+2025-11-12 11:48:58,060 - INFO - --- Starting processing for: WIPRO.NS ---
+2025-11-12 11:48:58,322 - INFO - Successfully fetched yfinance data for ticker: WIPRO.NS
+2025-11-12 11:48:59,784 - WARNING - Rate limit hit for 'Wipro share price'. Waiting for 60 seconds.
+2025-11-12 11:49:28,299 - INFO - [GRASIM.NS] Latest interest: 35.00, Baseline (7-day): 40.57, Change: -13.73%
+2025-11-12 11:49:28,300 - INFO - [GRASIM.NS] Latest interest: 35.00, Baseline (30-day): 13.83, Change: 153.01%
+2025-11-12 11:49:28,301 - INFO - Spike detected for GRASIM.NS on 30-day baseline! Increase: 153.01%
+2025-11-12 11:49:28,819 - INFO - No news articles found for '"Grasim Industries share price" India' in the last 24 hours.
+2025-11-12 11:49:29,356 - INFO - Plot saved to plots\GRASIM.NS_trend.png
+2025-11-12 11:49:33,522 - INFO - HTTP Request: POST https://api.telegram.org/bot8261159008:AAHUN8hmR9PulKcmIY_CerfLhA6jEBb8m_I/sendPhoto "HTTP/1.1 200 OK"
+2025-11-12 11:49:33,524 - INFO - Telegram alert sent successfully to chat ID 6564977824.
+2025-11-12 11:49:33,527 - INFO - --- Finished processing GRASIM.NS ---
+
+2025-11-12 11:49:33,528 - INFO - --- Starting processing for: TATAPOWER.NS ---
+2025-11-12 11:49:33,892 - INFO - Successfully fetched yfinance data for ticker: TATAPOWER.NS
+2025-11-12 11:49:35,062 - WARNING - Rate limit hit for 'Tata Power share price'. Waiting for 60 seconds.
+2025-11-12 11:50:11,312 - WARNING - Rate limit hit for 'WIPRO stock'. Waiting for 60 seconds.
+2025-11-12 11:50:46,072 - WARNING - Rate limit hit for 'TATAPOWER stock'. Waiting for 60 seconds.
+2025-11-12 11:51:21,316 - WARNING - No Google Trends data for WIPRO.NS. Aborting.
+2025-11-12 11:51:21,317 - INFO - --- Starting processing for: INFY.NS ---
+2025-11-12 11:51:21,646 - INFO - Successfully fetched yfinance data for ticker: INFY.NS
+2025-11-12 11:51:23,295 - WARNING - Rate limit hit for 'Infosys share price'. Waiting for 60 seconds.
+2025-11-12 11:51:56,076 - WARNING - No Google Trends data for TATAPOWER.NS. Aborting.
+2025-11-12 11:51:56,076 - INFO - --- Starting processing for: HDFCLIFE.NS ---
+2025-11-12 11:51:56,347 - INFO - Successfully fetched yfinance data for ticker: HDFCLIFE.NS
+2025-11-12 11:51:58,071 - WARNING - Rate limit hit for 'HDFC Life share price'. Waiting for 60 seconds.
+2025-11-12 11:52:34,726 - WARNING - Rate limit hit for 'INFY stock'. Waiting for 60 seconds.
+2025-11-12 11:53:10,100 - INFO - Successfully fetched Google Trends for keyword: 'HDFCLIFE stock'
+2025-11-12 11:53:20,103 - WARNING - No Google Trends data for HDFCLIFE.NS. Aborting.
+2025-11-12 11:53:20,104 - INFO - --- Starting processing for: HCLTECH.NS ---
+2025-11-12 11:53:20,369 - INFO - Successfully fetched yfinance data for ticker: HCLTECH.NS
+2025-11-12 11:53:22,493 - WARNING - Rate limit hit for 'HCL Tech share price'. Waiting for 60 seconds.
+2025-11-12 11:53:44,729 - WARNING - No Google Trends data for INFY.NS. Aborting.
+2025-11-12 11:53:44,730 - INFO - --- Starting processing for: PNB.NS ---
+2025-11-12 11:53:45,033 - INFO - Successfully fetched yfinance data for ticker: PNB.NS
+2025-11-12 11:53:46,977 - WARNING - Rate limit hit for 'PNB share price'. Waiting for 60 seconds.
+2025-11-12 11:55:33,599 - WARNING - Rate limit hit for 'HCLTECH stock'. Waiting for 60 seconds.
+2025-11-12 11:55:33,614 - WARNING - Rate limit hit for 'Punjab National Bank stock'. Waiting for 60 seconds.
+2025-11-12 11:56:43,602 - WARNING - No Google Trends data for HCLTECH.NS. Aborting.
+2025-11-12 11:56:43,603 - INFO - --- Starting processing for: BPCL.NS ---
+2025-11-12 11:56:43,618 - WARNING - No Google Trends data for PNB.NS. Aborting.
+2025-11-12 11:56:43,618 - INFO - --- Starting processing for: SUNPHARMA.NS ---
+2025-11-12 11:56:53,612 - ERROR - $BPCL.NS: possibly delisted; no price data found  (1d 2025-08-14 -> 2025-11-12)
+2025-11-12 11:56:53,613 - WARNING - No history found for ticker: BPCL.NS
+2025-11-12 11:56:53,628 - ERROR - $SUNPHARMA.NS: possibly delisted; no price data found  (1d 2025-08-14 -> 2025-11-12)
+2025-11-12 11:56:53,629 - WARNING - No history found for ticker: SUNPHARMA.NS
+2025-11-12 11:57:02,018 - INFO - --- Starting processing for: JSWSTEEL.NS ---
+2025-11-12 11:57:02,019 - INFO - --- Starting processing for: LT.NS ---
+2025-11-12 11:57:08,592 - ERROR - $JSWSTEEL.NS: possibly delisted; no price data found  (1d 2025-08-14 -> 2025-11-12)
+2025-11-12 11:57:08,612 - WARNING - No history found for ticker: JSWSTEEL.NS
